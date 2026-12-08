@@ -14,6 +14,7 @@ function runCase(name, transform, expectedStatus) {
     fs.cpSync(path.join(root, 'app'), path.join(fixture, 'app'), {recursive: true});
     const fleetPath = path.join(fixture, 'app', 'fleet-content.ts');
     fs.writeFileSync(fleetPath, transform(originalFleet));
+    fs.writeFileSync(path.join(fixture, 'app', 'research-fixture.ts'), "export const researchFixture = [{slug:'fixture'}];");
     const result = spawnSync(process.execPath, [validator], {cwd: fixture, encoding: 'utf8'});
     if ((result.status === 0) !== (expectedStatus === 0)) {
       console.error(`${name}: expected exit ${expectedStatus}, got ${result.status}.`);
@@ -27,17 +28,8 @@ function runCase(name, transform, expectedStatus) {
 }
 
 runCase('valid aggregate', (source) => source, 0);
-runCase(
-  'duplicate spread',
-  (source) => source.replace('...october12ResearchPosts,', '...october12ResearchPosts, ...october12ResearchPosts,'),
-  1,
-);
-runCase(
-  'missing imported batch with alternate spacing',
-  (source) => source
-    .replace("import {october12ResearchPosts}", "import { october12ResearchPosts }")
-    .replace('...october12ResearchPosts, ', ''),
-  1,
-);
-
+const withRecord = (source, entries) => source.replace('export const researchPosts: readonly ResearchPost[] = [];', `const sample = {slug: 'sample'}; export const researchPosts = [${entries}];`);
+runCase('duplicate slug', (source) => withRecord(source, 'sample, sample'), 1);
+runCase('invalid slug', (source) => withRecord(source, '{slug: ""}'), 1);
+runCase('missing imported record', (source) => "import { researchFixture } from './research-fixture';\n" + source, 1);
 console.log('Research aggregate validator mutation tests passed.');

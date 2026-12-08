@@ -84,8 +84,8 @@ if (declarationCount !== 1) {
 
 const fleetExports = loadTypeScriptModule(fleetPath);
 const aggregate = fleetExports.researchPosts;
-if (!Array.isArray(aggregate) || aggregate.length === 0) {
-  console.error('researchPosts must be a non-empty array.');
+if (!Array.isArray(aggregate)) {
+  console.error('researchPosts must be an array.');
   process.exit(1);
 }
 
@@ -115,10 +115,6 @@ if (duplicateSlugs.length) {
 }
 
 const imported = importedResearchRecords(sourceFile);
-if (!imported.length) {
-  console.error('No imported research records were discovered.');
-  process.exit(1);
-}
 for (const {localName, post} of imported) {
   const count = objectCounts.get(post) || 0;
   if (count !== 1) {

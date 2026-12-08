@@ -1,68 +1,3 @@
-import { additionalPublisherBlogDetails, additionalPublisherBlogPosts, august11BlogPosts, august11DetailsBySlug, august13BlogDetails, august13BlogPosts, august14BlogDetails, august14BlogPosts, august17BlogDetails, august17BlogPosts, publisherBlogDetails, publisherBlogPosts, secondPublisherBlogDetails, secondPublisherBlogPosts, thirdPublisherBlogDetails, thirdPublisherBlogPosts } from './publisherArticles';
-import { august20RepairDetails, august20RepairPosts } from './august20-repair-index';
-import { august21BlogDetails, august21BlogPosts } from './aug21-repair-index';
-import { august23BlogDetails, august23BlogPosts } from './aug23-blog-batch';
-import { august31BlogDetails, august31BlogPosts } from './august31-content';
-import { september1BlogDetails, september1BlogPosts } from './september1-content';
-import { september2BlogDetails, september2BlogPosts } from './september2-content';
-import { september3BlogDetails, september3BlogPosts } from './september3-blog';
-import { september4BlogDetails, september4BlogPosts } from './september4-content';
-import { september7BlogDetails, september7BlogPosts } from './september7-content';
-import { september8BlogDetails, september8BlogPosts } from './september8-content';
-import { september9BlogDetails, september9BlogPosts } from './september9-content';
-import { september10BlogDetails, september10BlogPosts } from './september10-content';
-import { september11BlogDetails, september11BlogPosts } from './september11-content';
-import { september14BlogDetails, september14BlogPosts } from './september14-content';
-import { september18BlogDetails, september18BlogPosts } from './september18-blog';
-import { september22BlogDetails, september22BlogPosts } from './september22-blog';
-import { september23BlogDetails, september23BlogPosts } from './september23-blog';
-import { september24BlogDetails, september24BlogPosts } from './september24-blog';
-import { september25BlogDetails, september25BlogPosts } from './september25-blog';
-import { september28BlogDetails, september28BlogPosts } from './september28-blog';
-import { october2BlogDetails, october2BlogPosts } from './october2-blog';
-import { october5BlogDetails, october5BlogPosts } from './october5-blog';
-import { october8BlogDetails, october8BlogPosts } from './october8-blog';
-import { october9BlogDetails, october9BlogPosts } from './october9-blog';
-import { october12BlogDetails, october12BlogPosts } from './october12-blog';
-import { october13BlogDetails, october13BlogPosts } from './october13-blog';
-import { oct22BlogDetails, oct22BlogPosts } from './oct22-blog';
-import { nov21CurrentBlogPosts } from './nov21-current-blog';
-import { nov22CurrentBlogPosts } from './nov22-current-blog';
-import { nov23CurrentBlogPosts } from './nov23-current-blog';
-import { nov24CurrentBlogPosts } from './nov24-current-blog';
-import { nov20CurrentBlogPosts } from './nov20-current-blog';
-import { nov19CurrentBlogPosts } from './nov19-current-blog';
-import { nov18CurrentBlogPosts } from './nov18-current-blog';
-import { nov17CurrentBlogPosts } from './nov17-current-blog';
-import { nov16CurrentBlogPosts } from './nov16-current-blog';
-import { nov11CurrentBlogPosts } from './nov11-current-blog';
-import { nov10CurrentBlogPosts } from './nov10-current-blog';
-import { nov09CurrentBlogPosts } from './nov09-current-blog';
-import { nov08CurrentBlogPosts } from './nov08-current-blog';
-import { nov07CurrentBlogPosts } from './nov07-current-blog';
-import { nov06CurrentBlogPosts } from './nov06-current-blog';
-import { nov05CurrentBlogPosts } from './nov05-current-blog';
-import { oct27CurrentBlogPosts } from './oct27-current-blog';
-import { oct26CurrentBlogPosts } from './oct26-current-blog';
-import { nov21CurrentBlogDetails } from './nov21-current-details';
-import { nov22CurrentBlogDetails } from './nov22-current-details';
-import { nov23CurrentBlogDetails } from './nov23-current-details';
-import { nov24CurrentBlogDetails } from './nov24-current-details';
-import { nov20CurrentBlogDetails } from './nov20-current-details';
-import { nov19CurrentBlogDetails } from './nov19-current-details';
-import { nov18CurrentBlogDetails } from './nov18-current-details';
-import { nov17CurrentBlogDetails } from './nov17-current-details';
-import { nov16CurrentBlogDetails } from './nov16-current-details';
-import { nov11CurrentBlogDetails } from './nov11-current-details';
-import { nov10CurrentBlogDetails } from './nov10-current-details';
-import { nov09CurrentBlogDetails } from './nov09-current-details';
-import { nov08CurrentBlogDetails } from './nov08-current-details';
-import { nov07CurrentBlogDetails } from './nov07-current-details';
-import { nov06CurrentBlogDetails } from './nov06-current-details';
-import { nov05CurrentBlogDetails } from './nov05-current-details';
-import { oct27CurrentBlogDetails } from './oct27-current-details';
-import { oct26CurrentBlogDetails } from './oct26-current-details';
-
 export const site = {
   domain: 'OutsourcePayrollCompany.com',
   slug: 'outsourcepayrollcompany',
@@ -195,66 +130,16 @@ export const services = [
   },
 ] as const;
 
-export const blogPosts = [
-  ...nov24CurrentBlogPosts,
-  ...nov23CurrentBlogPosts,
-  ...nov22CurrentBlogPosts,
-  ...nov21CurrentBlogPosts,
-  ...nov20CurrentBlogPosts,
-  ...nov19CurrentBlogPosts,
-  ...nov18CurrentBlogPosts,
-  ...nov17CurrentBlogPosts,
-  ...nov16CurrentBlogPosts,
-  ...nov11CurrentBlogPosts,
-  ...nov10CurrentBlogPosts,
-  ...nov09CurrentBlogPosts,
-  ...nov08CurrentBlogPosts,
-  ...nov07CurrentBlogPosts,
-  ...nov06CurrentBlogPosts,
-  ...nov05CurrentBlogPosts,
-  ...oct27CurrentBlogPosts,
-  ...oct26CurrentBlogPosts,
-  ...oct22BlogPosts,
-  ...october13BlogPosts,
-  ...october12BlogPosts,
-  ...october8BlogPosts,
-  ...october9BlogPosts,
-  ...october5BlogPosts,
-  ...october2BlogPosts,
-  ...september28BlogPosts,
-  ...september25BlogPosts,
-  ...september24BlogPosts,
-  ...september22BlogPosts,
-  ...september23BlogPosts,
-  ...september18BlogPosts,
-  ...september14BlogPosts,
-  ...september11BlogPosts,
-  ...september10BlogPosts,
-  ...september9BlogPosts,
-  ...september8BlogPosts,
-  ...september7BlogPosts,
-  ...september4BlogPosts,
-  ...september3BlogPosts,
-  ...september2BlogPosts,
-  ...september1BlogPosts,
-  ...august31BlogPosts,
-  ...august23BlogPosts,
-  ...august21BlogPosts,
-  ...august20RepairPosts,
-  ...august17BlogPosts,
-  ...august14BlogPosts,
-  ...august13BlogPosts,
-  ...august11BlogPosts,
-  ...thirdPublisherBlogPosts,
-  ...publisherBlogPosts,
-  ...additionalPublisherBlogPosts,
-  ...secondPublisherBlogPosts,
+export const blogPosts: { slug: string; title: string; excerpt: string; minutes: number; image?: string; published: string; updated?: string; batchIndex?: number }[] = [
   {
-    slug: 'outsource-payroll-company-planning',
-    title: 'How to plan outsourced payroll support',
-    excerpt: 'Map payroll prep, approvals, access, and provider handoffs before you assign the work.',
-    minutes: 10,
-  },] as const;
+    "slug": "payroll-outsourcing-service-level-agreement",
+    "title": "Write payroll outsourcing service levels around decisions and evidence",
+    "excerpt": "Turn vague responsiveness promises into measurable service windows, owner actions, exception states, and verification records.",
+    "minutes": 14,
+    "published": "2026-09-28",
+    "batchIndex": 1
+  }
+];
 
 type BlogDetail = {
   takeaways: string[];
@@ -277,135 +162,225 @@ type BlogDetail = {
 };
 
 export const blogDetails: Record<string, BlogDetail> = {
-  ...nov24CurrentBlogDetails,
-  ...nov23CurrentBlogDetails,
-  ...nov22CurrentBlogDetails,
-  ...nov21CurrentBlogDetails,
-  ...nov20CurrentBlogDetails,
-  ...nov19CurrentBlogDetails,
-  ...nov18CurrentBlogDetails,
-  ...nov17CurrentBlogDetails,
-  ...nov16CurrentBlogDetails,
-  ...nov11CurrentBlogDetails,
-  ...nov10CurrentBlogDetails,
-  ...nov09CurrentBlogDetails,
-  ...nov08CurrentBlogDetails,
-  ...nov07CurrentBlogDetails,
-  ...nov06CurrentBlogDetails,
-  ...nov05CurrentBlogDetails,
-  ...oct27CurrentBlogDetails,
-  ...oct26CurrentBlogDetails,
-  ...oct22BlogDetails,
-  ...october13BlogDetails,
-  ...october12BlogDetails,
-  ...october8BlogDetails,
-  ...october9BlogDetails,
-  ...october5BlogDetails,
-  ...october2BlogDetails,
-  ...september28BlogDetails,
-  ...september25BlogDetails,
-  ...september24BlogDetails,
-  ...september22BlogDetails,
-  ...september23BlogDetails,
-  ...september18BlogDetails,
-  ...september14BlogDetails,
-  ...september11BlogDetails,
-  ...september10BlogDetails,
-  ...september9BlogDetails,
-  ...september8BlogDetails,
-  ...september7BlogDetails,
-  ...september4BlogDetails,
-  ...september3BlogDetails,
-  ...september2BlogDetails,
-  ...september1BlogDetails,
-  ...august31BlogDetails,
-  ...august23BlogDetails,
-  ...august21BlogDetails,
-  ...august20RepairDetails,
-  ...august17BlogDetails,
-  ...august14BlogDetails,
-  ...august13BlogDetails,
-  ...august11DetailsBySlug,
-  ...publisherBlogDetails,
-  ...additionalPublisherBlogDetails,
-  ...secondPublisherBlogDetails,
-  ...thirdPublisherBlogDetails,
-  'payroll-file-transfer-checklist': august31BlogDetails['payroll-file-transfer-checklist'],
-  'outsource-payroll-company-planning': {
-    takeaways: [
-      'Keep final payroll approval with a named payroll owner or provider.',
-      'Hand off repeatable prep work before you hand off judgment calls.',
-      'Give each Filipino payroll worker only the system access needed for the assigned task.',
-      'Test the plan on one pay cycle, then fix the gaps before adding more work.',
+  "payroll-outsourcing-service-level-agreement": {
+    "takeaways": [
+      "Define the service-level design scope, evidence, and owners before comparison.",
+      "Use a service schedule connected to the payroll calendar and responsibility matrix instead of general claims.",
+      "Pilot one bounded cycle before expanding the handoff."
     ],
-    readinessRows: [
-      { area: 'Timesheets', ready: 'A standard file, deadline, and manager approval path exist.', ownerCheck: 'The payroll owner reviews missing or unusual hours.' },
-      { area: 'Employee changes', ready: 'New hire, termination, rate, and bank changes use separate logged requests.', ownerCheck: 'An authorized owner approves each change before entry.' },
-      { area: 'Payroll inbox', ready: 'Common questions have approved replies and a clear routing list.', ownerCheck: 'Pay disputes, tax, benefits, and garnishment questions are escalated.' },
-      { area: 'Provider handoff', ready: 'The provider receives one clean checklist with links to source records.', ownerCheck: 'The owner signs off before the final submission.' },
-    ],
-    sections: [
+    "readinessRows": [
       {
-        heading: 'Start with the work around payroll',
-        paragraphs: [
-          'Payroll outsourcing can mean two different things. A payroll company may calculate wages, taxes, and checks. A Filipino payroll support worker may collect the inputs, chase missing approvals, keep the change log clean, and prepare the handoff. Decide which kind of help you need before you compare providers.',
-          'Most small teams should begin with the work around payroll. That includes timesheet follow-up, employee document checks, inbox sorting, calendar reminders, and exception reports. These jobs repeat each pay period and leave a record that the payroll owner can review. Final pay approval, tax choices, bank changes, garnishments, and termination decisions should stay with the authorized owner or payroll provider.',
-        ],
+        "area": "Scope",
+        "ready": "Population, period, systems, deadline, and exclusions are written.",
+        "ownerCheck": "Confirm the decision and authority."
       },
       {
-        heading: 'Draw the approval line in writing',
-        paragraphs: [
-          'A vague job description is risky around payroll data. Write down what the Filipino payroll support worker can prepare, what they can enter, and what they must stop and send to an owner. Use plain examples. For instance: "You may add an approved address change to the tracker. You may not change a bank account or pay rate without a second approval."',
-          'Name the person who gives that approval. A shared inbox is not an owner. The Filipino payroll worker needs a person, a backup person, and a response time for urgent items near payroll cut-off. This keeps a late question from turning into a guess.',
-        ],
-        bullets: [
-          'The Filipino payroll worker may collect and organize source records.',
-          'The Filipino payroll worker may flag missing data and send approved reminders.',
-          'The payroll owner decides disputed hours, rates, deductions, and final corrections.',
-          'The provider or authorized owner submits and approves the final payroll run.',
-        ],
+        "area": "Evidence",
+        "ready": "Facts, claims, assumptions, and observations remain distinct.",
+        "ownerCheck": "Resolve conflicts."
       },
       {
-        heading: 'Build one pay-period control sheet',
-        paragraphs: [
-          'Use one tracker for the first handoff. It can be a protected spreadsheet or a task board inside an approved system. Add the employee or department, the item needed, its source, the manager who must approve it, the due date, and the current status. Link to the source record instead of copying sensitive data into extra tools.',
-          'The tracker should show exceptions, not become a second payroll system. A missing-timesheet list is useful. A loose copy of every employee bank detail is not. The IRS keeps separate guidance on employment tax records, so ask your payroll or tax adviser which records your business must retain and where those records should live.',
-        ],
+        "area": "Access",
+        "ready": "Named access is limited to the task.",
+        "ownerCheck": "Approve removal date."
       },
       {
-        heading: 'Limit access before the first login',
-        paragraphs: [
-          'Payroll files contain names, addresses, pay data, tax details, and bank information. Start with the least access the Filipino payroll worker needs. Use a named account, turn on multifactor authentication, and avoid sending passwords in chat or email. CISA recommends MFA because a stolen password alone is then not enough to enter the account.',
-          'Split risky actions when the software allows it. A Filipino payroll worker can prepare a change, while the payroll owner approves it. Review the access list after the first pay cycle and remove anything the worker did not use. Keep an exit checklist too, even during a trial, so accounts can be closed without hunting through old messages.',
-        ],
+        "area": "Decision",
+        "ready": "Consequential questions have owners.",
+        "ownerCheck": "Record the decision."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Start the service-level design review with a bounded decision",
+        "paragraphs": [
+          "Turn vague responsiveness promises into measurable service windows, owner actions, exception states, and verification records. The working output is a service schedule connected to the payroll calendar and responsibility matrix. Name the entities, worker populations, payroll periods, systems, currencies, deadlines, and owners inside scope. Put exclusions beside the scope. A Philippines-based support specialist can collect records, maintain the comparison, and chase approved follow-ups. The specialist must stop when the work requires commercial remedies, severity policy, statutory interpretation, release approval, and acceptance of service risk.",
+          "Capture event definition, start timestamp, pause rule, time zone, severity, provider action, buyer dependency, evidence source, remedy, and review cadence. Keep protected details in approved systems and use masked references in coordination views. Label every item as a source fact, provider statement, buyer assumption, calculation, owner decision, or observed result. A copied value without a source, a date without a time zone, and an approval without scope remain gaps."
+        ]
       },
       {
-        heading: 'Run one cycle as a supervised test',
-        paragraphs: [
-          'Do not move every payroll task on day one. Pick one pay period and a small lane, such as timesheet follow-up plus the missing-approval report. Give the Filipino payroll worker two or three good examples, the cut-off calendar, and the stop rules. The payroll owner should check the tracker each day during that first cycle.',
-          'After payroll closes, review what arrived late, which questions needed an owner, and where the Filipino payroll worker lacked a source or example. Fix those points in the checklist. Add another task only when the first lane is easy to review. The goal is a cleaner handoff with fewer surprises, not a quick transfer of every responsibility.',
-        ],
+        "heading": "Use a scenario that exposes the handoffs",
+        "paragraphs": [
+          "Test this event: an urgent correction is reported before payday but after the ordinary processing window. Before discussing a solution, write the expected source, preparer, reviewer, decision owner, backup, deadline, escalation, system record, and output check. Repeat the exercise with an ordinary event. The contrast shows whether the operating model works every cycle or depends on improvised attention during an emergency.",
+          "Watch for this failure: a fast response promise never says whether acknowledgement, human triage, owner decision, or completed correction stops the clock. Record what is missing and who can supply it. Do not reward a workaround that uses personal memory, shared credentials, an unverified message, or authority the preparer does not hold. A successful walkthrough is evidence about the proposed workflow, not a guarantee of future accuracy."
+        ]
       },
+      {
+        "heading": "Make the topic-specific comparison",
+        "paragraphs": [
+          "Define response and resolution separately. An automated acknowledgement can be useful, but it is not diagnosis, workaround, corrected file, approved rerun, or verified employee outcome. Name the evidence for every stage and use the source calendar for business-day promises. Review event-level misses before percentages because thousands of low-impact acknowledgements can conceal one failed payroll release. Watch for incentives to close and reopen tickets or request unnecessary information simply to pause a timer.",
+          "Apply this reproducible test: replay ordinary, late, incomplete, and high-impact requests against the proposed clock rules. Preserve the source version, observation time, participant role, output, exception, and follow-up. Ask for records that match the proposed service instead of generic marketing material. When evidence is confidential, note its scope, date, authorized reviewer, and conclusion without copying protected contents into a broad project file."
+        ]
+      },
+      {
+        "heading": "Inspect the service-level design evidence field by field",
+        "paragraphs": [
+          "Document event definition inside a service schedule connected to the payroll calendar and responsibility matrix; preserve the source for event definition, the person who supplied it, the observation time, and the owner who can resolve a conflict. For service-level design, test start timestamp against a current protected record. Mark whether start timestamp is confirmed, missing, stale, contradictory, assumed, or waiting for an authorized decision. Trace pause rule through the proposed workflow for service-level design. Show where pause rule enters, who may change it, which validation applies, and what output proves the approved value survived. Give time zone a named acceptance check in a service schedule connected to the payroll calendar and responsibility matrix. A reviewer should reproduce the check without relying on oral history, a private spreadsheet, or access beyond the declared role. Document severity inside a service schedule connected to the payroll calendar and responsibility matrix; preserve the source for severity, the person who supplied it, the observation time, and the owner who can resolve a conflict.",
+          "For service-level design, test provider action against a current protected record. Mark whether provider action is confirmed, missing, stale, contradictory, assumed, or waiting for an authorized decision. Trace buyer dependency through the proposed workflow for service-level design. Show where buyer dependency enters, who may change it, which validation applies, and what output proves the approved value survived. Give evidence source a named acceptance check in a service schedule connected to the payroll calendar and responsibility matrix. A reviewer should reproduce the check without relying on oral history, a private spreadsheet, or access beyond the declared role. Document remedy inside a service schedule connected to the payroll calendar and responsibility matrix; preserve the source for remedy, the person who supplied it, the observation time, and the owner who can resolve a conflict. For service-level design, test and review cadence against a current protected record. Mark whether and review cadence is confirmed, missing, stale, contradictory, assumed, or waiting for an authorized decision."
+        ]
+      },
+      {
+        "heading": "Separate evidence from consequential decisions",
+        "paragraphs": [
+          "Payroll support may organize facts, apply an approved comparison, maintain statuses, and prepare questions. It must not silently convert ambiguity into a company instruction. Decisions about commercial remedies, severity policy, statutory interpretation, release approval, and acceptance of service risk stay with named client owners and qualified advisers. If several functions participate, split the questions so payroll, HR, finance, treasury, tax, legal, privacy, security, and the provider accept only the portions within their authority.",
+          "Use authoritative sources for changeable recordkeeping, tax, privacy, and security statements. The IRS employer guide, Department of Labor recordkeeping summary, NIST control guidance, and Philippine privacy law support their respective subjects, but none replaces advice for the buyer's jurisdiction, workforce, contract, or facts. State an unresolved interpretation plainly and route it to its owner."
+        ]
+      },
+      {
+        "heading": "Build a decision record another reviewer can follow",
+        "paragraphs": [
+          "The record should connect the original question, approved scope, sources, comparison method, exceptions, owner responses, and current result. Preserve rejected or superseded versions rather than rewriting the path after correction. Use statuses that name the next action, such as missing source, conflicting evidence, owner decision required, access blocked, provider response due, retest required, or output unverified.",
+          "A decision-ready summary leads with the choice required, affected population, deadline, last confirmed state, material conflicts, assumptions, evidence links, and consequence of no response. Separate mandatory conditions from desirable improvements. The owner should be able to accept, reject, condition, or escalate without reconstructing the case from meetings and private messages."
+        ]
+      },
+      {
+        "heading": "Protect payroll data throughout the review",
+        "paragraphs": [
+          "Store payroll, tax, identity, banking, benefit, and employment records only in approved systems. A coordination view usually needs a case reference, masked population, period, status, owner, due time, and protected link. Do not move full exports into chat or private spreadsheets merely because the approved repository takes longer to open.",
+          "Use named accounts, multifactor authentication where available, and access limited to the task and population. Review permissions after the first cycle and remove what was not used. Unexpected payment instructions, identity documents, executable files, or urgent requests from an unverified sender belong in the company's verification or security process. A cutoff never makes an unsafe channel acceptable."
+        ]
+      },
+      {
+        "heading": "Pilot one complete cycle before expanding",
+        "paragraphs": [
+          "Define one representative population, period, source set, expected output, reviewer, stop conditions, and rollback or exit path. Set an overlap window and time zone between the Philippines-based support lane and the client owner. Include at least one ordinary case, one late or incomplete case, and one high-consequence exception. Keep the pilot small enough that the owner can inspect every handoff.",
+          "Track eligible events, human review time, owner-wait time, completion time, reopened cases, and disputed classifications. These counts and times describe workflow performance; they do not prove payroll correctness, legal compliance, savings, or employee outcomes. At closeout, examine every consequential exception, remove unused access, keep unresolved items with owners and dates, and decide whether the evidence supports expansion, correction, negotiation, or a stop."
+        ]
+      },
+      {
+        "heading": "Read the service-level design measures without hiding exceptions",
+        "paragraphs": [
+          "Measure eligible events for the declared service-level design population and period. Record the numerator, denominator, exclusions, source system, observation time, and owner for eligible events. Inspect the underlying cases before treating the result as a trend or provider comparison.",
+          "Measure human review time for the declared service-level design population and period. Record the numerator, denominator, exclusions, source system, observation time, and owner for human review time. Keep owner-wait time and unresolved evidence visible instead of removing them to improve the result.",
+          "Measure owner-wait time for the declared service-level design population and period. Record the numerator, denominator, exclusions, source system, observation time, and owner for owner-wait time. Inspect the underlying cases before treating the result as a trend or provider comparison.",
+          "Measure completion time for the declared service-level design population and period. Record the numerator, denominator, exclusions, source system, observation time, and owner for completion time. Keep owner-wait time and unresolved evidence visible instead of removing them to improve the result.",
+          "Measure reopened cases for the declared service-level design population and period. Record the numerator, denominator, exclusions, source system, observation time, and owner for reopened cases. Inspect the underlying cases before treating the result as a trend or provider comparison.",
+          "Measure and disputed classifications for the declared service-level design population and period. Record the numerator, denominator, exclusions, source system, observation time, and owner for and disputed classifications. Keep owner-wait time and unresolved evidence visible instead of removing them to improve the result."
+        ]
+      },
+      {
+        "heading": "Run an owner exercise for service-level design",
+        "paragraphs": [
+          "Give the declared service-level design owner this situation without a recommended answer: an urgent correction is reported before payday but after the ordinary processing window. Ask the owner to identify the authoritative record, immediate decision, prohibited shortcut, last reversible time, backup authority, and evidence that would close the event. Compare that response with a service schedule connected to the payroll calendar and responsibility matrix. Any missing field becomes a specific design action rather than a general request for better communication. Preserve the owner's reasoning beside the scenario so a later reviewer can tell whether the operating rule changed or the facts were different.",
+          "Now introduce the known failure mode: a fast response promise never says whether acknowledgement, human triage, owner decision, or completed correction stops the clock. Ask the preparer to stop at the first point where written authority or current evidence is absent. Then apply replay ordinary, late, incomplete, and high-impact requests against the proposed clock rules. The exercise should produce an exception owner, next action, due time, protected source link, and observable acceptance check. Review eligible events, human review time, owner-wait time, completion time, reopened cases, and disputed classifications after the exercise, but keep individual high-consequence cases visible even when the aggregate looks acceptable."
+        ]
+      },
+      {
+        "heading": "Turn the finding into an accountable handoff",
+        "paragraphs": [
+          "For Outsource Payroll Company, the practical boundary is preparation and evidence coordination. The support lane can maintain the register, compare approved fields, prepare follow-ups, and package exceptions for review. The client retains consequential decisions and final payroll authority. That division should appear in the working instructions, responsibility map, access design, and owner review.",
+          "Bring one redacted example, the current cutoff calendar, source systems, and owner map to a scoping call. Those materials are enough to design a checked first cycle around a service schedule connected to the payroll calendar and responsibility matrix. Expansion should follow an observable successful handoff, not a broad promise that all payroll work can move at once."
+        ]
+      }
     ],
-    roleBrief: [
-      'Role: Payroll preparation and follow-up support',
-      'First task lane: Collect timesheets and manager approvals, then prepare the missing-item report',
-      'Tools: List the payroll, timekeeping, HR, file, and ticket systems the Filipino payroll worker may use',
-      'Access: Named account, MFA, least privilege, and no solo bank or pay-rate changes',
-      'Daily output: Updated tracker with source links, missing items, owners, and due dates',
-      'Stop rules: Escalate disputed hours, taxes, garnishments, benefits, terminations, bank changes, and final pay approval',
-      'Owner review: Named payroll owner checks exceptions before provider handoff',
+    "roleBrief": [
+      "Routine: Write payroll outsourcing service levels around decisions and evidence",
+      "Output: a service schedule connected to the payroll calendar and responsibility matrix",
+      "Access: named, least-privilege accounts",
+      "Approval: authorized client owners",
+      "Stop: unclear source, identity, channel, scope, or authority"
     ],
-    faqs: [
-      { question: 'What payroll work should we outsource first?', answer: 'Start with timesheet chasing, missing approval lists, employee-change logs, inbox sorting, and provider handoff notes. The work should repeat and be easy for an owner to check.' },
-      { question: 'Can a Philippines-based support worker approve payroll?', answer: 'Keep final approval with your authorized payroll owner or provider. A Filipino payroll support worker can prepare records and flag exceptions, but should not decide disputed pay, taxes, bank changes, or deductions.' },
-      { question: 'How much system access should the Filipino payroll worker get?', answer: 'Give the least access needed for the first task lane. Use a named account and MFA. Add permissions only when a real task requires them and an owner agrees.' },
-      { question: 'How long should the first test run?', answer: 'Use one complete pay cycle. That gives the team a real deadline, real exceptions, and a clear review point without turning a suggested timeline into a promise.' },
+    "faqs": [
+      {
+        "question": "Who owns service-level design?",
+        "answer": "Support prepares a service schedule connected to the payroll calendar and responsibility matrix; authorized client owners retain commercial remedies, severity policy, statutory interpretation, release approval, and acceptance of service risk."
+      },
+      {
+        "question": "What should the first pilot include?",
+        "answer": "Use one representative cycle including an urgent correction is reported before payday but after the ordinary processing window."
+      },
+      {
+        "question": "How is progress reviewed?",
+        "answer": "Track eligible events, human review time, owner-wait time, completion time, reopened cases, and disputed classifications, then verify consequential exceptions with their owners."
+      }
     ],
-    sources: [
-      { name: 'IRS: Understanding employment taxes', url: 'https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes', note: 'Overview of federal employment tax responsibilities for employers.' },
-      { name: 'IRS: Employment tax recordkeeping', url: 'https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-recordkeeping', note: 'IRS guidance on employment tax records and retention.' },
-      { name: 'CISA: Turn on multifactor authentication', url: 'https://www.cisa.gov/secure-our-world/turn-mfa', note: 'Plain guidance on using MFA to protect accounts.' },
+    "sources": [
+      {
+        "name": "IRS Publication 15 (2026), Employer's Tax Guide",
+        "url": "https://www.irs.gov/publications/p15",
+        "note": "Official employer guidance for federal payroll records, deposits, reporting, and corrections."
+      },
+      {
+        "name": "U.S. Department of Labor Fact Sheet #21",
+        "url": "https://www.dol.gov/agencies/whd/fact-sheets/21-flsa-recordkeeping",
+        "note": "Official summary of federal wage and hour recordkeeping requirements."
+      },
+      {
+        "name": "NIST SP 800-53 Rev. 5",
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+        "note": "Official security and privacy control guidance."
+      },
+      {
+        "name": "Philippine National Privacy Commission: Data Privacy Act",
+        "url": "https://privacy.gov.ph/data-privacy-act/",
+        "note": "Official Philippine privacy resource for teams handling personal information."
+      }
     ],
-  },
+    "rich": {
+      "keyword": "service-level design",
+      "marker": "opc-20260928-payroll-outsourcing-service-level-agreement",
+      "published": "2026-09-28",
+      "image": "/blog-heroes/payroll-cycle-closeout-ledger.png",
+      "directAnswer": [
+        "Turn vague responsiveness promises into measurable service windows, owner actions, exception states, and verification records.",
+        "Base the decision on a service schedule connected to the payroll calendar and responsibility matrix and keep consequential authority with the client."
+      ],
+      "stats": [],
+      "quote": {
+        "text": "There is no implicit trust granted to assets or user accounts based solely on their physical or network location.",
+        "attribution": "NIST SP 800-207",
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final"
+      },
+      "chart": {
+        "title": "A controlled service-level design review",
+        "description": "Scope, evidence, owner decision, pilot, and verified handoff.",
+        "methods": "Process illustration, not a measured result."
+      },
+      "graphic": {
+        "title": "Write payroll outsourcing service levels around decisions and evidence",
+        "description": "A bounded path from buyer question to accountable decision.",
+        "steps": [
+          "Scope",
+          "Evidence",
+          "Decide",
+          "Pilot"
+        ]
+      },
+      "banners": [
+        {
+          "eyebrow": "Plan one payroll support lane",
+          "heading": "Turn the decision into a checked first cycle",
+          "text": "Bring a redacted example, cutoff, systems, and owner map.",
+          "href": "/contact",
+          "label": "Plan payroll support"
+        }
+      ],
+      "internalLinks": [
+        {
+          "href": "/services/reporting-and-qa",
+          "label": "Relevant payroll support service"
+        },
+        {
+          "href": "/services/reporting-and-qa",
+          "label": "Payroll reporting and QA support"
+        },
+        {
+          "href": "/contact",
+          "label": "Plan payroll support"
+        }
+      ]
+    },
+    "publication": {
+      "internalLinks": [
+        "/services/reporting-and-qa",
+        "/services/reporting-and-qa",
+        "/contact"
+      ],
+      "externalLink": "https://www.dol.gov/agencies/whd/fact-sheets/21-flsa-recordkeeping",
+      "related": [
+        "/blog/payroll-outsourcing-rfp-scorecard",
+        "/blog/payroll-outsourcing-implementation-timeline"
+      ]
+    }
+  }
 };
