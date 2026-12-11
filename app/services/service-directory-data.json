@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/accruable-benefits-reporting",
+        "title": "Accruable Benefits Report Services",
+        "image": "/service-catalog/accruable-benefits-reporting.jpg"
+      },
+      {
+        "path": "/services/employee-records-management-outsourcing",
+        "title": "Employee Records Management Services",
+        "image": "/service-catalog/employee-records-management-outsourcing.jpg"
+      },
+      {
+        "path": "/services/new-hire-reporting",
+        "title": "New Hire Reporting and Setup",
+        "image": "/service-catalog/new-hire-reporting.jpg"
+      },
+      {
+        "path": "/services/time-and-attendance-tracking",
+        "title": "Time and Attendance Tracking",
+        "image": "/service-catalog/time-and-attendance-tracking.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/contractor-payment-administration",
+        "title": "Contractor Payment Administration",
+        "image": "/service-catalog/contractor-payment-administration.jpg"
+      },
+      {
+        "path": "/services/custom-payroll-reports",
+        "title": "Custom Payroll Reporting Services",
+        "image": "/service-catalog/custom-payroll-reports.jpg"
+      },
+      {
+        "path": "/services/dedicated-offshore-payroll-team",
+        "title": "Dedicated Offshore Payroll Staff",
+        "image": "/service-catalog/dedicated-offshore-payroll-team.jpg"
+      },
+      {
+        "path": "/services/direct-deposit-setup-services-payroll-outsourced",
+        "title": "Direct Deposit Authorization and Setup Support for Outsourced Payroll",
+        "image": "/service-catalog/direct-deposit-setup-services-payroll-outsourced.jpg"
+      },
+      {
+        "path": "/services/employee-self-service-payroll-portal-support",
+        "title": "Employee Self-Service Payroll Portal Support",
+        "image": "/service-catalog/employee-self-service-payroll-portal-support.jpg"
+      },
+      {
+        "path": "/services/multi-state-payroll-processing",
+        "title": "End-to-End Salaried, Hourly, Commission and Bonus Payroll Execution",
+        "image": "/service-catalog/multi-state-payroll-processing.jpg"
+      },
+      {
+        "path": "/services/payroll-general-ledger-reconciliation",
+        "title": "General Ledger Payroll Reconciliation and Journal Mapping",
+        "image": "/service-catalog/payroll-general-ledger-reconciliation.jpg"
+      },
+      {
+        "path": "/services/payroll-tax-remittance",
+        "title": "Multi-State Payroll Tax Withholding, Remittance and Registration",
+        "image": "/service-catalog/payroll-tax-remittance.jpg"
+      },
+      {
+        "path": "/services/new-hire-payroll-setup",
+        "title": "New Hire Payroll Setup",
+        "image": "/service-catalog/new-hire-payroll-setup.jpg"
+      },
+      {
+        "path": "/services/payroll-process-documentation-services-outsourced",
+        "title": "Outsourced Payroll Process Documentation Support",
+        "image": "/service-catalog/payroll-process-documentation-services-outsourced.jpg"
+      },
+      {
+        "path": "/services/admin-support",
+        "title": "Payroll admin support",
+        "image": "/refresh-20261112/service2.webp"
+      },
+      {
+        "path": "/services/payroll-audit-support",
+        "title": "Payroll Audit Support Services for Outsourced Filipino Payroll Teams",
+        "image": "/service-catalog/payroll-audit-support.jpg"
+      },
+      {
+        "path": "/services/payroll-compliance-support",
+        "title": "Payroll Compliance Management",
+        "image": "/service-catalog/payroll-compliance-support.jpg"
+      },
+      {
+        "path": "/services/payroll-data-entry",
+        "title": "Payroll Data Entry",
+        "image": "/refresh-20261112/service4.webp"
+      },
+      {
+        "path": "/services/payroll-data-migration",
+        "title": "Payroll Data Migration Support Services",
+        "image": "/service-catalog/payroll-data-migration.jpg"
+      },
+      {
+        "path": "/services/customer-support",
+        "title": "Payroll employee support",
+        "image": "/service-catalog/customer-support.jpg"
+      },
+      {
+        "path": "/services/operations-support",
+        "title": "Payroll operations support",
+        "image": "/refresh-20261112/service0.webp"
+      },
+      {
+        "path": "/services/payroll-policy-administration-service",
+        "title": "Payroll Policy Administration & Update Notification Service",
+        "image": "/service-catalog/payroll-policy-administration-service.jpg"
+      },
+      {
+        "path": "/services/payroll-preparation",
+        "title": "Payroll Preparation",
+        "image": "/refresh-20261112/service6-v2.webp"
+      },
+      {
+        "path": "/services/payroll-query-support",
+        "title": "Payroll Query Support",
+        "image": "/service-catalog/payroll-query-support.jpg"
+      },
+      {
+        "path": "/services/payroll-registers-and-journal-entry-preparation-services",
+        "title": "Payroll Register & Journal Entry Preparation Services",
+        "image": "/service-catalog/payroll-registers-and-journal-entry-preparation-services.jpg"
+      },
+      {
+        "path": "/services/payroll-reporting",
+        "title": "Payroll Reporting",
+        "image": "/service-catalog/payroll-reporting.jpg"
+      },
+      {
+        "path": "/services/reporting-and-qa",
+        "title": "Payroll reporting and QA support",
+        "image": "/refresh-20261112/service3.webp"
+      },
+      {
+        "path": "/services/payroll-tax-filing",
+        "title": "Payroll Tax Filing Services",
+        "image": "/service-catalog/payroll-tax-filing.jpg"
+      },
+      {
+        "path": "/services/post-payroll-accounting-entries",
+        "title": "Post-Payroll Accounting Entries Service",
+        "image": "/service-catalog/post-payroll-accounting-entries.jpg"
+      },
+      {
+        "path": "/services/payroll-regulatory-labor-compliance-support-philippines",
+        "title": "Regulatory & Labor Compliance Support for Payroll",
+        "image": "/service-catalog/payroll-regulatory-labor-compliance-support-philippines.jpg"
+      },
+      {
+        "path": "/services/timekeeping-and-payroll-data-import",
+        "title": "Timekeeping Integration & Hours Import for Payroll",
+        "image": "/service-catalog/timekeeping-and-payroll-data-import.jpg"
+      },
+      {
+        "path": "/services/timesheet-reconciliation",
+        "title": "Timesheet Reconciliation",
+        "image": "/service-catalog/timesheet-reconciliation.jpg"
+      },
+      {
+        "path": "/services/year-end-payroll-preparation",
+        "title": "Year-End Payroll Preparation",
+        "image": "/service-catalog/year-end-payroll-preparation.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/benefits-deduction-administration",
+        "title": "Benefits Deduction Administration",
+        "image": "/refresh-20261112/service7.webp"
+      },
+      {
+        "path": "/services/garnishment-management",
+        "title": "Garnishment Management Services",
+        "image": "/service-catalog/garnishment-management.jpg"
+      },
+      {
+        "path": "/services/leave-balance-administration",
+        "title": "Leave Balance Administration",
+        "image": "/service-catalog/leave-balance-administration.jpg"
+      },
+      {
+        "path": "/services/multi-currency-payslips",
+        "title": "Multi-Currency Payslip Generation",
+        "image": "/service-catalog/multi-currency-payslips.jpg"
+      }
+    ]
+  }
+]
