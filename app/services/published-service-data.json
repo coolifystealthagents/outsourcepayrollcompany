@@ -1,0 +1,1153 @@
+{
+  "timesheet-reconciliation": {
+    "existing": true,
+    "title": "Timekeeping Integration and Timesheet Reconciliation",
+    "group": "inputs",
+    "deliverable": "A pay-period reconciliation with source timestamps, unmatched entries and sign-off status.",
+    "example": "Approved hours in the scheduling export differ from a time-clock revision. Record the variance and route it to the supervisor before staging the payroll input.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A pay-period reconciliation with source timestamps, unmatched entries and sign-off status.",
+    "workflow": [
+      {
+        "title": "Supported timekeeping systems",
+        "description": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Hours reconciliation and exception handling process",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Turnaround times and approval workflow",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A pay-period reconciliation with source timestamps, unmatched entries and sign-off status."
+      }
+    ],
+    "start": "Bring approved source records, the relevant cutoff and the designated payroll reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A pay-period reconciliation with source timestamps, unmatched entries and sign-off status."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved source records, the relevant cutoff and the designated payroll reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/timesheet-reconciliation.jpg",
+    "alt": "Following up on one missing piece during Timesheet Reconciliation Services"
+  },
+  "new-hire-payroll-setup": {
+    "existing": true,
+    "title": "New Hire Payroll Setup and Onboarding Data Support",
+    "group": "inputs",
+    "deliverable": "A new-starter payroll checklist and readiness report with restricted source links.",
+    "example": "A starter submits their bank information through the wrong channel. Flag the item for secure resubmission and keep the setup pending until the authorized payroll owner verifies it.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A new-starter payroll checklist and readiness report with restricted source links.",
+    "workflow": [
+      {
+        "title": "Documents and Data Collected",
+        "description": "tax forms, employment details, pay rates, and bank details gathered against a checklist. Start with approved source records, the relevant cutoff and the designated payroll reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Record Setup",
+        "description": "employee profiles, pay components, and deduction elections entered into your payroll system. Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Completeness Audit",
+        "description": "missing-item tracking and confirmation before the employee's first pay run. Deliver the reviewed work alongside a list of unresolved items and owners. A new-starter payroll checklist and readiness report with restricted source links."
+      }
+    ],
+    "start": "Bring approved source records, the relevant cutoff and the designated payroll reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A new-starter payroll checklist and readiness report with restricted source links."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved source records, the relevant cutoff and the designated payroll reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/new-hire-payroll-setup.jpg",
+    "alt": "A colleague explaining one small detail during New Hire Payroll Setup"
+  },
+  "payroll-query-support": {
+    "existing": true,
+    "title": "Payroll Query Support and Account Management for Outsourced Payroll Teams",
+    "group": "people",
+    "deliverable": "A payroll inquiry register with employee reference, approved response and escalation owner.",
+    "example": "An employee reports that a deduction changed without explanation. Confirm the pay period and deduction label, then route the record to payroll for interpretation before responding.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with an authorized worker reference, restricted source records and the HR review owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A payroll inquiry register with employee reference, approved response and escalation owner.",
+    "workflow": [
+      {
+        "title": "Dedicated account management structure",
+        "description": "Start with an authorized worker reference, restricted source records and the HR review owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Employee payroll question handling and ticket workflow",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Ownership matrix between client HR and outsourced team",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A payroll inquiry register with employee reference, approved response and escalation owner."
+      }
+    ],
+    "start": "Bring an authorized worker reference, restricted source records and the HR review owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A payroll inquiry register with employee reference, approved response and escalation owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized worker reference, restricted source records and the HR review owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-query-support.jpg",
+    "alt": "A colleague explaining one small detail during Vendor Records and 1099 Support"
+  },
+  "leave-balance-administration": {
+    "existing": true,
+    "title": "Leave Management and Leave Balance Tracking",
+    "group": "people",
+    "deliverable": "A dated leave balance rollforward with approved requests and adjustment exceptions.",
+    "example": "A leave request crosses two pay periods. Link the approval to both periods and ask HR to confirm the split before updating the balance register.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with an authorized worker reference, restricted source records and the HR review owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A dated leave balance rollforward with approved requests and adjustment exceptions.",
+    "workflow": [
+      {
+        "title": "Employee leave applications",
+        "description": "Start with an authorized worker reference, restricted source records and the HR review owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Monthly leave accrual tracking",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Leave documentation and reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A dated leave balance rollforward with approved requests and adjustment exceptions."
+      }
+    ],
+    "start": "Bring an authorized worker reference, restricted source records and the HR review owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A dated leave balance rollforward with approved requests and adjustment exceptions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized worker reference, restricted source records and the HR review owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/leave-balance-administration.jpg",
+    "alt": "The person responsible taking a call during Leave Balance Administration"
+  },
+  "payroll-reporting": {
+    "existing": true,
+    "title": "Outsourced Payroll Reporting Support",
+    "group": "reports",
+    "deliverable": "A payroll and labor-cost pack with control totals, department breakdowns and variance explanations.",
+    "example": "A department’s wage total changes after a cost center transfer. Show the old and new cost center assignments and have the controller confirm whether to restate the prior comparison.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A payroll and labor-cost pack with control totals, department breakdowns and variance explanations.",
+    "workflow": [
+      {
+        "title": "Scheduled Payroll Summary Reports",
+        "description": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Labor Cost Breakdown by Department or Cost Center",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Period-over-Period Variance Review",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A payroll and labor-cost pack with control totals, department breakdowns and variance explanations."
+      }
+    ],
+    "start": "Bring the finalized register or ledger extract, cutoff and sign-off owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A payroll and labor-cost pack with control totals, department breakdowns and variance explanations."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the finalized register or ledger extract, cutoff and sign-off owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-reporting.jpg",
+    "alt": "A quiet moment immediately after the task during Bank Reconciliation Support"
+  },
+  "year-end-payroll-preparation": {
+    "existing": true,
+    "title": "Year-End Payroll Tax Report Generation (W-2s & 1099s)",
+    "group": "reports",
+    "deliverable": "A year-end reconciliation file, draft form data and a dated corrections queue for the authorized filer.",
+    "example": "A contractor’s recorded name differs between the payment register and approved tax record. Pair both references and ask the filer to resolve the identity before including the draft in a submission set.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A year-end reconciliation file, draft form data and a dated corrections queue for the authorized filer.",
+    "workflow": [
+      {
+        "title": "Year-end data validation",
+        "description": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "W-2 and 1099 preparation",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Delivery timeline and corrections process",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A year-end reconciliation file, draft form data and a dated corrections queue for the authorized filer."
+      },
+      {
+        "title": "Additional handoff detail",
+        "description": "A year-end form preparation checklist and reconciled employer and contractor totals for the authorized filer. A contractor changes taxpayer details after draft forms are prepared. Confirm the updated record before restaging the form package."
+      }
+    ],
+    "start": "Bring the finalized register or ledger extract, cutoff and sign-off owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A year-end reconciliation file, draft form data and a dated corrections queue for the authorized filer."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the finalized register or ledger extract, cutoff and sign-off owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/year-end-payroll-preparation.jpg",
+    "alt": "An informal walk-through in the working space during Year-End Payroll Preparation"
+  },
+  "customer-support": {
+    "existing": true,
+    "title": "Outsourced Payroll Query Support and Employee Portal Administration",
+    "group": "people",
+    "deliverable": "A portal inquiry register with approved navigation help and a privacy-safe escalation path.",
+    "example": "A worker can see a pay statement but says an older record is missing. Record the pay period and portal symptom, and send the lookup to the payroll owner through the restricted queue.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with an authorized worker reference, restricted source records and the HR review owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A portal inquiry register with approved navigation help and a privacy-safe escalation path.",
+    "workflow": [
+      {
+        "title": "Employee pay and deduction query triage",
+        "description": "Start with an authorized worker reference, restricted source records and the HR review owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Portal-based self-service access for pay records",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Escalation and resolution tracking with response-time targets",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A portal inquiry register with approved navigation help and a privacy-safe escalation path."
+      }
+    ],
+    "start": "Bring an authorized worker reference, restricted source records and the HR review owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A portal inquiry register with approved navigation help and a privacy-safe escalation path."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized worker reference, restricted source records and the HR review owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/customer-support.jpg",
+    "alt": "Receiving the first work item of a shift during Payroll Query Support"
+  },
+  "time-and-attendance-tracking": {
+    "existing": false,
+    "title": "Time and Attendance Tracking",
+    "group": "inputs",
+    "deliverable": "An attendance register with submitted, approved and unresolved hours by pay period.",
+    "example": "A shift crosses midnight at the cutoff. Document both source dates and ask payroll which period owns the hours.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An attendance register with submitted, approved and unresolved hours by pay period.",
+    "workflow": [
+      {
+        "title": "Mobile and desktop timesheet submission",
+        "description": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Schedule change and hours approval workflow",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Real-time hours reports feeding payroll processing",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An attendance register with submitted, approved and unresolved hours by pay period."
+      }
+    ],
+    "start": "Bring approved source records, the relevant cutoff and the designated payroll reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An attendance register with submitted, approved and unresolved hours by pay period."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved source records, the relevant cutoff and the designated payroll reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/time-and-attendance-tracking.jpg",
+    "alt": "An anonymous workstation between appointments during Passive Candidate Sourcing Virtual Assistant"
+  },
+  "payroll-data-migration": {
+    "existing": false,
+    "title": "Payroll Data Migration Support Services",
+    "group": "inputs",
+    "deliverable": "A payroll data migration map, parallel-run reconciliation and exceptions requiring sign-off.",
+    "example": "A prior-system year-to-date balance differs from the current register. Link both sources and keep the employee row outside the approved migration batch until reconciled.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A payroll data migration map, parallel-run reconciliation and exceptions requiring sign-off.",
+    "workflow": [
+      {
+        "title": "Scope of Data Mapped (employee records, payroll history, YTD balances, deductions)",
+        "description": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Extraction, Cleansing and Validation Steps",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Parallel-Run Reconciliation and Sign-Off",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A payroll data migration map, parallel-run reconciliation and exceptions requiring sign-off."
+      }
+    ],
+    "start": "Bring approved source records, the relevant cutoff and the designated payroll reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A payroll data migration map, parallel-run reconciliation and exceptions requiring sign-off."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved source records, the relevant cutoff and the designated payroll reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-data-migration.jpg",
+    "alt": "Preparing the next day’s materials during Payroll Data Entry Services"
+  },
+  "payroll-tax-filing": {
+    "existing": false,
+    "title": "Payroll Tax Filing Services",
+    "group": "compliance",
+    "deliverable": "A filing preparation file with register totals, source references and a deadline calendar for the authorized filer.",
+    "example": "A corrected run changes withholding totals after a draft is prepared. Mark the draft superseded and send updated totals for review.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A filing preparation file with register totals, source references and a deadline calendar for the authorized filer.",
+    "workflow": [
+      {
+        "title": "Federal, state and local filing calendar",
+        "description": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Automated tax calculation and deposits",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Filing confirmations and paperless record access",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A filing preparation file with register totals, source references and a deadline calendar for the authorized filer."
+      }
+    ],
+    "start": "Bring the applicable source instructions, restricted workpapers and the qualified reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A filing preparation file with register totals, source references and a deadline calendar for the authorized filer."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the applicable source instructions, restricted workpapers and the qualified reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-tax-filing.jpg",
+    "alt": "A brief question between two colleagues during Reporting and Tax Preparation Support Virtual Assistant"
+  },
+  "payroll-tax-remittance": {
+    "existing": false,
+    "title": "Multi-State Payroll Tax Withholding, Remittance and Registration",
+    "group": "compliance",
+    "deliverable": "A remittance preparation and tracking worksheet tying approved amounts to agency notices and records.",
+    "example": "An agency acknowledgment shows a different amount from the planned remittance. Isolate the difference before the authorized owner takes further action.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A remittance preparation and tracking worksheet tying approved amounts to agency notices and records.",
+    "workflow": [
+      {
+        "title": "SUI, SIT and local tax coverage",
+        "description": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "State employer account registrations and local tax ID management",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Remote and hybrid team compliance across all 50 states",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A remittance preparation and tracking worksheet tying approved amounts to agency notices and records."
+      }
+    ],
+    "start": "Bring the applicable source instructions, restricted workpapers and the qualified reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A remittance preparation and tracking worksheet tying approved amounts to agency notices and records."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the applicable source instructions, restricted workpapers and the qualified reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-tax-remittance.jpg",
+    "alt": "Finishing the last open item before leaving during Vendor Records and 1099 Support"
+  },
+  "dedicated-offshore-payroll-team": {
+    "existing": false,
+    "title": "Dedicated Offshore Payroll Staff",
+    "group": "inputs",
+    "deliverable": "A dedicated payroll team scope with cutoff coverage, access approvals and review ownership.",
+    "example": "A pay-period cutoff falls outside current coverage. Confirm the proposed window and backup review owner before staffing is finalized.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A dedicated payroll team scope with cutoff coverage, access approvals and review ownership.",
+    "workflow": [
+      {
+        "title": "Team selection and onboarding steps",
+        "description": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Full-time and part-time staffing options",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Scaling and pricing model with pay-when-live terms",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A dedicated payroll team scope with cutoff coverage, access approvals and review ownership."
+      }
+    ],
+    "start": "Bring approved source records, the relevant cutoff and the designated payroll reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A dedicated payroll team scope with cutoff coverage, access approvals and review ownership."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved source records, the relevant cutoff and the designated payroll reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/dedicated-offshore-payroll-team.jpg",
+    "alt": "A brief question between two colleagues during Payroll Preparation Services"
+  },
+  "multi-state-payroll-processing": {
+    "existing": false,
+    "title": "End-to-End Salaried, Hourly, Commission and Bonus Payroll Execution",
+    "group": "compliance",
+    "deliverable": "A jurisdiction worklist with employee record inputs, documented exceptions and qualified-review checkpoints.",
+    "example": "A worker moves during the pay period. Record the effective date from HR and flag jurisdiction treatment for the payroll specialist.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A jurisdiction worklist with employee record inputs, documented exceptions and qualified-review checkpoints.",
+    "workflow": [
+      {
+        "title": "Payroll cycle scope by pay type",
+        "description": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Timecard verification and PTO accrual process",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Direct deposit and paystub delivery schedule",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A jurisdiction worklist with employee record inputs, documented exceptions and qualified-review checkpoints."
+      }
+    ],
+    "start": "Bring the applicable source instructions, restricted workpapers and the qualified reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A jurisdiction worklist with employee record inputs, documented exceptions and qualified-review checkpoints."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the applicable source instructions, restricted workpapers and the qualified reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/multi-state-payroll-processing.jpg",
+    "alt": "An anonymous workstation between appointments during Year-End Payroll Preparation"
+  },
+  "payroll-compliance-support": {
+    "existing": false,
+    "title": "Payroll Compliance Management",
+    "group": "compliance",
+    "deliverable": "A payroll compliance control inventory with source rules, deadlines and named control owners.",
+    "example": "A new payment type enters the register with no documented treatment. Capture the change and ask the qualified owner to approve a control update.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A payroll compliance control inventory with source rules, deadlines and named control owners.",
+    "workflow": [
+      {
+        "title": "Regulations covered by jurisdiction",
+        "description": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Compliance review and update process",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Audit trail and error reduction measures",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A payroll compliance control inventory with source rules, deadlines and named control owners."
+      }
+    ],
+    "start": "Bring the applicable source instructions, restricted workpapers and the qualified reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A payroll compliance control inventory with source rules, deadlines and named control owners."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the applicable source instructions, restricted workpapers and the qualified reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-compliance-support.jpg",
+    "alt": "Checking a discrepancy against a second source during Payroll Query Support"
+  },
+  "garnishment-management": {
+    "existing": false,
+    "title": "Garnishment Management Services",
+    "group": "compliance",
+    "deliverable": "A restricted garnishment administration queue with order references, approval and unresolved items.",
+    "example": "A new notice arrives for an employee with an active order. Record both references and escalate the next action to the approved payroll reviewer.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A restricted garnishment administration queue with order references, approval and unresolved items.",
+    "workflow": [
+      {
+        "title": "Garnishment order intake and setup",
+        "description": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Automated deduction tracking and balance monitoring",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Remittance scheduling and payee reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A restricted garnishment administration queue with order references, approval and unresolved items."
+      }
+    ],
+    "start": "Bring the applicable source instructions, restricted workpapers and the qualified reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A restricted garnishment administration queue with order references, approval and unresolved items."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the applicable source instructions, restricted workpapers and the qualified reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/garnishment-management.jpg",
+    "alt": "Following up on one missing piece during Aging Report Preparation"
+  },
+  "multi-currency-payslips": {
+    "existing": false,
+    "title": "Multi-Currency Payslip Generation",
+    "group": "reports",
+    "deliverable": "A payslip preparation checklist with display currency, source currency and exchange-rate provenance.",
+    "example": "A reviewer finds a displayed conversion date that differs from the approved rate date. Hold the output and request an approved rate correction.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A payslip preparation checklist with display currency, source currency and exchange-rate provenance.",
+    "workflow": [
+      {
+        "title": "Multi-currency payroll processing",
+        "description": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Local and foreign currency payslips",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Confidential payroll data handling",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A payslip preparation checklist with display currency, source currency and exchange-rate provenance."
+      }
+    ],
+    "start": "Bring the finalized register or ledger extract, cutoff and sign-off owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A payslip preparation checklist with display currency, source currency and exchange-rate provenance."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the finalized register or ledger extract, cutoff and sign-off owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/multi-currency-payslips.jpg",
+    "alt": "A practical bottleneck being resolved during Timesheet Reconciliation Services"
+  },
+  "employee-records-management-outsourcing": {
+    "existing": false,
+    "title": "Employee Records Management Services",
+    "group": "people",
+    "deliverable": "A restricted employee records checklist, access register and unresolved data change log.",
+    "example": "A personal data update arrives through an unverified channel. Pause the edit and route the request to the authorized HR procedure.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with an authorized worker reference, restricted source records and the HR review owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A restricted employee records checklist, access register and unresolved data change log.",
+    "workflow": [
+      {
+        "title": "Employee File Setup & Maintenance",
+        "description": "Start with an authorized worker reference, restricted source records and the HR review owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Records Accuracy Controls",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Data Confidentiality & Access Protocols",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A restricted employee records checklist, access register and unresolved data change log."
+      }
+    ],
+    "start": "Bring an authorized worker reference, restricted source records and the HR review owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A restricted employee records checklist, access register and unresolved data change log."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized worker reference, restricted source records and the HR review owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/employee-records-management-outsourcing.jpg",
+    "alt": "One person reviewing a routine correction during Contractor Payment Administration"
+  },
+  "payroll-audit-support": {
+    "existing": false,
+    "title": "Payroll Audit Support Services for Outsourced Filipino Payroll Teams",
+    "group": "compliance",
+    "deliverable": "A payroll audit evidence index, request log and open control findings.",
+    "example": "A sample lacks a signed approval. Keep the record visible and ask the process owner for evidence or an explanation before clearing the gap.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A payroll audit evidence index, request log and open control findings.",
+    "workflow": [
+      {
+        "title": "Payroll register and deduction accuracy checks",
+        "description": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Timesheet-to-payroll variance and exception review",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Audit-ready documentation and discrepancy log preparation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A payroll audit evidence index, request log and open control findings."
+      }
+    ],
+    "start": "Bring the applicable source instructions, restricted workpapers and the qualified reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A payroll audit evidence index, request log and open control findings."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the applicable source instructions, restricted workpapers and the qualified reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-audit-support.jpg",
+    "alt": "Finishing the last open item before leaving during Aging Report Preparation"
+  },
+  "custom-payroll-reports": {
+    "existing": false,
+    "title": "Custom Payroll Reporting Services",
+    "group": "reports",
+    "deliverable": "A custom reporting definition sheet, sample output and reconciliation to the pay register.",
+    "example": "A manager wants labor cost grouped by department and location. Confirm the classification rules and reconcile the totals before using the report.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A custom reporting definition sheet, sample output and reconciliation to the pay register.",
+    "workflow": [
+      {
+        "title": "Report request and specification intake",
+        "description": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Custom report build and validation",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Recurring delivery and revisions",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A custom reporting definition sheet, sample output and reconciliation to the pay register."
+      }
+    ],
+    "start": "Bring the finalized register or ledger extract, cutoff and sign-off owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A custom reporting definition sheet, sample output and reconciliation to the pay register."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the finalized register or ledger extract, cutoff and sign-off owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/custom-payroll-reports.jpg",
+    "alt": "A check before sending something out during Payroll Reporting Services"
+  },
+  "payroll-regulatory-labor-compliance-support-philippines": {
+    "existing": false,
+    "title": "Regulatory & Labor Compliance Support for Payroll",
+    "group": "compliance",
+    "deliverable": "A Philippine payroll deadline tracker and compliance monitoring pack for qualified review.",
+    "example": "A proposed change affects the payroll calendar. Attach the approved source and ask the qualified owner to confirm the effective date.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A Philippine payroll deadline tracker and compliance monitoring pack for qualified review.",
+    "workflow": [
+      {
+        "title": "Compliance Scope Overview",
+        "description": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Compliance Calendar & Monitoring",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Compliance Review Reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A Philippine payroll deadline tracker and compliance monitoring pack for qualified review."
+      }
+    ],
+    "start": "Bring the applicable source instructions, restricted workpapers and the qualified reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A Philippine payroll deadline tracker and compliance monitoring pack for qualified review."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the applicable source instructions, restricted workpapers and the qualified reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-regulatory-labor-compliance-support-philippines.jpg",
+    "alt": "One person reviewing a routine correction during Expense Report Review"
+  },
+  "accruable-benefits-reporting": {
+    "existing": false,
+    "title": "Accruable Benefits Report Services",
+    "group": "reports",
+    "deliverable": "A benefits accrual rollforward with adjustments, source records and reconciliation.",
+    "example": "A benefits adjustment was entered under the wrong effective month. Capture the difference before and after correction for review.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A benefits accrual rollforward with adjustments, source records and reconciliation.",
+    "workflow": [
+      {
+        "title": "Accrual categories and benefit types covered",
+        "description": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Report preparation and data sources",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Reporting frequency and review process",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A benefits accrual rollforward with adjustments, source records and reconciliation."
+      }
+    ],
+    "start": "Bring the finalized register or ledger extract, cutoff and sign-off owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A benefits accrual rollforward with adjustments, source records and reconciliation."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the finalized register or ledger extract, cutoff and sign-off owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/accruable-benefits-reporting.jpg",
+    "alt": "Finishing the last open item before leaving during Benefits Deduction Administration"
+  },
+  "contractor-payment-administration": {
+    "existing": true,
+    "title": "Outsourced Contractor Payment Administration Support",
+    "group": "reports",
+    "deliverable": "A contractor invoice register with cutoff, supporting records and unresolved payment questions.",
+    "example": "A vendor resubmits an invoice with a revised amount after it was staged. Preserve both versions and ask the approver to confirm the payable amount before the payment file advances.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A contractor invoice register with cutoff, supporting records and unresolved payment questions.",
+    "workflow": [
+      {
+        "title": "Contractor Invoice and Payment Data Processing",
+        "description": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Payment Schedule and Status Query Handling",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Payment Record Maintenance and Reconciliation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A contractor invoice register with cutoff, supporting records and unresolved payment questions."
+      }
+    ],
+    "start": "Bring the finalized register or ledger extract, cutoff and sign-off owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A contractor invoice register with cutoff, supporting records and unresolved payment questions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the finalized register or ledger extract, cutoff and sign-off owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/contractor-payment-administration.jpg",
+    "alt": "Someone retrieving an item from its normal storage during Contractor Payment Administration"
+  },
+  "payroll-registers-and-journal-entry-preparation-services": {
+    "existing": false,
+    "title": "Payroll Register & Journal Entry Preparation Services",
+    "group": "reports",
+    "deliverable": "A register-to-journal workpaper with account mappings and a dated exception list.",
+    "example": "A new earnings code does not appear in the approved chart of accounts mapping. Hold it out of the ready journal and request the controller’s coding.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A register-to-journal workpaper with account mappings and a dated exception list.",
+    "workflow": [
+      {
+        "title": "Payroll register compilation and review",
+        "description": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "GL account mapping and journal entry file preparation",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Register-to-ledger reconciliation and variance notes",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A register-to-journal workpaper with account mappings and a dated exception list."
+      }
+    ],
+    "start": "Bring the finalized register or ledger extract, cutoff and sign-off owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A register-to-journal workpaper with account mappings and a dated exception list."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the finalized register or ledger extract, cutoff and sign-off owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-registers-and-journal-entry-preparation-services.jpg",
+    "alt": "The person responsible taking a call during Reporting and Tax Preparation Support Virtual Assistant"
+  },
+  "post-payroll-accounting-entries": {
+    "existing": false,
+    "title": "Post-Payroll Accounting Entries Service",
+    "group": "reports",
+    "deliverable": "A reviewed post-payroll entry package with references to finalized payroll and posting exceptions.",
+    "example": "A payroll reversal posts in the next accounting period. Record which period each register belongs to and refer the adjusting entry to finance.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A reviewed post-payroll entry package with references to finalized payroll and posting exceptions.",
+    "workflow": [
+      {
+        "title": "Entry Preparation Workflow",
+        "description": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Chart of Accounts Mapping",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Month-End Payroll Reconciliation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A reviewed post-payroll entry package with references to finalized payroll and posting exceptions."
+      }
+    ],
+    "start": "Bring the finalized register or ledger extract, cutoff and sign-off owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A reviewed post-payroll entry package with references to finalized payroll and posting exceptions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the finalized register or ledger extract, cutoff and sign-off owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/post-payroll-accounting-entries.jpg",
+    "alt": "Sorting completed and outstanding work during Management Reporting Support"
+  },
+  "payroll-general-ledger-reconciliation": {
+    "existing": false,
+    "title": "General Ledger Payroll Reconciliation and Journal Mapping",
+    "group": "reports",
+    "deliverable": "A payroll-to-ledger reconciliation with source IDs, explaining items and reviewer notes.",
+    "example": "A ledger balance differs from gross payroll after a payroll correction. Compare matching run IDs and route the unidentified difference to accounting.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A payroll-to-ledger reconciliation with source IDs, explaining items and reviewer notes.",
+    "workflow": [
+      {
+        "title": "Automatic mapping of gross wages, employer taxes and deductions",
+        "description": "Start with the finalized register or ledger extract, cutoff and sign-off owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Payroll bank clearing account reconciliation",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Tax remittance confirmation process",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A payroll-to-ledger reconciliation with source IDs, explaining items and reviewer notes."
+      }
+    ],
+    "start": "Bring the finalized register or ledger extract, cutoff and sign-off owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A payroll-to-ledger reconciliation with source IDs, explaining items and reviewer notes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the finalized register or ledger extract, cutoff and sign-off owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-general-ledger-reconciliation.jpg",
+    "alt": "Sorting completed and outstanding work during Payroll Reporting Services"
+  },
+  "employee-self-service-payroll-portal-support": {
+    "existing": false,
+    "title": "Employee Self-Service Payroll Portal Support",
+    "group": "people",
+    "deliverable": "A payroll portal support guide, inquiry log and escalation route for private account changes.",
+    "example": "An employee says their address update is missing. Guide them to the approved workflow and send any account verification to the system owner.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with an authorized worker reference, restricted source records and the HR review owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A payroll portal support guide, inquiry log and escalation route for private account changes.",
+    "workflow": [
+      {
+        "title": "Mobile-friendly pay stub access",
+        "description": "Start with an authorized worker reference, restricted source records and the HR review owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Employee personal information updates",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Reduced payroll admin workload via self-service",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A payroll portal support guide, inquiry log and escalation route for private account changes."
+      }
+    ],
+    "start": "Bring an authorized worker reference, restricted source records and the HR review owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A payroll portal support guide, inquiry log and escalation route for private account changes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized worker reference, restricted source records and the HR review owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/employee-self-service-payroll-portal-support.jpg",
+    "alt": "A quiet moment immediately after the task during Leave Balance Administration"
+  },
+  "payroll-process-documentation-services-outsourced": {
+    "existing": false,
+    "title": "Outsourced Payroll Process Documentation Support",
+    "group": "inputs",
+    "deliverable": "A versioned payroll procedure pack with cutoff decisions, approval checks and exception handling.",
+    "example": "A backup administrator follows a worksheet with an old approval step. Identify the version in use and have the process owner publish the approved replacement.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A versioned payroll procedure pack with cutoff decisions, approval checks and exception handling.",
+    "workflow": [
+      {
+        "title": "Payroll workflow and procedure mapping",
+        "description": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Cutoff, approval and exception rule documentation",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Role-based payroll checklists and handover notes",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A versioned payroll procedure pack with cutoff decisions, approval checks and exception handling."
+      }
+    ],
+    "start": "Bring approved source records, the relevant cutoff and the designated payroll reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A versioned payroll procedure pack with cutoff decisions, approval checks and exception handling."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved source records, the relevant cutoff and the designated payroll reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-process-documentation-services-outsourced.jpg",
+    "alt": "Receiving the first work item of a shift during Receipt and Expense Documentation"
+  },
+  "payroll-policy-administration-service": {
+    "existing": false,
+    "title": "Payroll Policy Administration & Update Notification Service",
+    "group": "compliance",
+    "deliverable": "A policy administration worklist with approved versions, effective dates and queries requiring interpretation.",
+    "example": "A manager references a policy older than the current version. Record the discrepancy and route interpretation to the authorized HR owner.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A policy administration worklist with approved versions, effective dates and queries requiring interpretation.",
+    "workflow": [
+      {
+        "title": "Policy Documentation and Maintenance",
+        "description": "drafting and maintaining payroll policy documents (pay cycles, cutoffs, deductions, leave and overtime rules). Start with the applicable source instructions, restricted workpapers and the qualified reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Update Notification Records",
+        "description": "logging each policy change with effective dates and communicating changes to employees and managers. Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Policy Compliance Support",
+        "description": "aligning day-to-day payroll processing with the approved policies and flagging exceptions for client review. Deliver the reviewed work alongside a list of unresolved items and owners. A policy administration worklist with approved versions, effective dates and queries requiring interpretation."
+      }
+    ],
+    "start": "Bring the applicable source instructions, restricted workpapers and the qualified reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A policy administration worklist with approved versions, effective dates and queries requiring interpretation."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the applicable source instructions, restricted workpapers and the qualified reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-policy-administration-service.jpg",
+    "alt": "A field note or paper worklist being updated during Payroll Preparation Services"
+  },
+  "direct-deposit-setup-services-payroll-outsourced": {
+    "existing": false,
+    "title": "Direct Deposit Authorization and Setup Support for Outsourced Payroll",
+    "group": "inputs",
+    "deliverable": "A direct deposit input and validation checklist with restricted approvals and unresolved change requests.",
+    "example": "An employee requests a bank change close to cutoff. Route it through independent verification before staging any update.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A direct deposit input and validation checklist with restricted approvals and unresolved change requests.",
+    "workflow": [
+      {
+        "title": "Employee direct deposit form collection and verification",
+        "description": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Bank account detail validation and data entry into payroll records",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Split deposit and account change request administration",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A direct deposit input and validation checklist with restricted approvals and unresolved change requests."
+      }
+    ],
+    "start": "Bring approved source records, the relevant cutoff and the designated payroll reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A direct deposit input and validation checklist with restricted approvals and unresolved change requests."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved source records, the relevant cutoff and the designated payroll reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/direct-deposit-setup-services-payroll-outsourced.jpg",
+    "alt": "A detail of the actual tools in use during Benefits Deduction Administration"
+  },
+  "timekeeping-and-payroll-data-import": {
+    "existing": false,
+    "title": "Timekeeping Integration & Hours Import for Payroll",
+    "group": "inputs",
+    "deliverable": "An integration import checklist with mapped fields, control totals and error routing.",
+    "example": "A timesheet export identifies overtime with a new code. Match it to the approved code table and flag unmapped values before import.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An integration import checklist with mapped fields, control totals and error routing.",
+    "workflow": [
+      {
+        "title": "Importing hours and wages into payroll",
+        "description": "Start with approved source records, the relevant cutoff and the designated payroll reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Integrated timekeeping system use",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Online payroll entry options",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An integration import checklist with mapped fields, control totals and error routing."
+      }
+    ],
+    "start": "Bring approved source records, the relevant cutoff and the designated payroll reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An integration import checklist with mapped fields, control totals and error routing."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved source records, the relevant cutoff and the designated payroll reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/timekeeping-and-payroll-data-import.jpg",
+    "alt": "Preparing an item for handoff during Payroll Data Entry Services"
+  },
+  "new-hire-reporting": {
+    "existing": false,
+    "title": "New Hire Reporting and Setup",
+    "group": "people",
+    "deliverable": "A new-hire reporting preparation packet with state-routing inputs, source records and an authorized filer handoff.",
+    "example": "A start date changes after the initial report is prepared. Update the draft and let the named filer confirm the submission timing.",
+    "owner": "Your payroll owner and qualified advisers approve classifications, adjustments, filings and payment release. The support team prepares restricted source records and reviewable workpapers.",
+    "intro": "Start with an authorized worker reference, restricted source records and the HR review owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A new-hire reporting preparation packet with state-routing inputs, source records and an authorized filer handoff.",
+    "workflow": [
+      {
+        "title": "New Hire Report Creation",
+        "description": "Start with an authorized worker reference, restricted source records and the HR review owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "State Filing Process",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Employee Record Setup Inputs",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A new-hire reporting preparation packet with state-routing inputs, source records and an authorized filer handoff."
+      }
+    ],
+    "start": "Bring an authorized worker reference, restricted source records and the HR review owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A new-hire reporting preparation packet with state-routing inputs, source records and an authorized filer handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized worker reference, restricted source records and the HR review owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/new-hire-reporting.jpg",
+    "alt": "Looking up a reference before making a decision during New Hire Payroll Setup"
+  }
+}
