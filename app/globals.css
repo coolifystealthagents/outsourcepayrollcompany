@@ -216,7 +216,7 @@ time{text-transform:none}
 
 /* Contrast for editorial labels, controls and section headings */
 html:root:has(link[rel="canonical"][href$="/about"]) body main > section.section > div.container.content-narrow > a.btn.primary{color:#1a1a1a!important}
-html:root:has(link[rel="canonical"][href*="/blog/"]) body main > section.final-cta > div.container > a.btn.primary{color:#1a1a1a!important}
+
 html:root:has(link[rel="canonical"][href$="/pricing"]) body main > section.section > div.container.pricing-grid > article.price-card.tier-1 > a.btn.primary{color:#1a1a1a!important}
 html:root:has(link[rel="canonical"][href$="/pricing"]) body main > section.section > div.container.pricing-grid > article.price-card.tier-2 > a.btn.primary{color:#1a1a1a!important}
 html:root:has(link[rel="canonical"][href$="/pricing"]) body main > section.section > div.container.pricing-grid > article.price-card.tier-3 > a.btn.primary{color:#1a1a1a!important}
