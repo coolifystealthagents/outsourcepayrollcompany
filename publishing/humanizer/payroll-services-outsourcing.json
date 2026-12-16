@@ -1,0 +1,31 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/payroll-services-outsourcing.before.md",
+  "before_sha256": "7e34b0d59176c4f9ec43c449dd738d782bb99a2f32b1b21ebada6bee5627ac66",
+  "audit_path": "publishing/humanizer/payroll-services-outsourcing.audit.md",
+  "final_sha256": "9b11136fa556cca429ce4d51840e6b2b34b0d779885bef17b39016a6fc533dfc",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Payroll Services Outsourcing",
+    "What is Payroll Outsourcing?",
+    "Benefits of Outsourcing Payroll Services",
+    "How Payroll Outsourcing Works",
+    "Cost Considerations and ROI",
+    "Choosing the Right Payroll Outsourcing Partner",
+    "FAQ: Common concerns about outsourcing payroll",
+    "Do we lose control of payroll?",
+    "Is our employee data safe?",
+    "Can we keep some payroll tasks in house?",
+    "How long does switching take?",
+    "Will outsourcing always save money?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

@@ -2,6 +2,8 @@ import { notFound } from 'next/navigation';
 import { Header, Footer, CTA, JsonLd } from '../../components';
 import { blogDetails, blogPosts, site } from '../../data';
 import { ArticleToc, ArticleTocMobile } from '../../article-toc';
+import { Dec15Article } from '../../dec15-payroll-article';
+import { dec15Article } from '../../dec15-blog';
 
 const siteUrl = 'https://outsourcepayrollcompany.com';
 
@@ -80,7 +82,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const post = blogPosts.find((item) => item.slug === slug);
   const canonical = `${siteUrl}/blog/${slug}`;
-  const image = blogDetails[slug]?.rich?.image;
+  const image = blogDetails[slug]?.rich?.image ?? (post && 'image' in post ? post.image : undefined);
 
   return {
     title: post?.title || 'Payroll guide',
@@ -99,6 +101,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  if (slug === dec15Article.slug) return <Dec15Article article={dec15Article} />;
   const post = blogPosts.find((item) => item.slug === slug);
   if (!post) notFound();
   const detail = blogDetails[post.slug];

@@ -1,3 +1,4 @@
+import { dec15BlogPosts } from './dec15-blog';
 export const site = {
   domain: 'OutsourcePayrollCompany.com',
   slug: 'outsourcepayrollcompany',
@@ -131,6 +132,7 @@ export const services = [
 ] as const;
 
 export const blogPosts: { slug: string; title: string; excerpt: string; minutes: number; image?: string; published: string; updated?: string; batchIndex?: number }[] = [
+  ...dec15BlogPosts,
   {
     "slug": "payroll-outsourcing-service-level-agreement",
     "title": "Write payroll outsourcing service levels around decisions and evidence",
