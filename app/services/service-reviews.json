@@ -1,0 +1,224 @@
+{
+  "accruable-benefits-reporting": {
+    "scenario": "A balance report excludes an approved absence recorded just after cutoff.",
+    "evidence": "Accrual period, approved absence, and report date",
+    "check": "Reconcile the balance before circulating the revised report",
+    "owner": "Benefits reporting owner"
+  },
+  "admin-support": {
+    "scenario": "A payroll intake item lacks the period to which it applies.",
+    "evidence": "Source request, requested date, and payroll queue",
+    "check": "Confirm the period before entering the item into the working list",
+    "owner": "Payroll administrator"
+  },
+  "benefits-deduction-administration": {
+    "scenario": "An enrollment change arrives after the deduction file is staged.",
+    "evidence": "Enrollment reference, effective date, and staged deduction",
+    "check": "Decide which pay period should reflect the approved change",
+    "owner": "Benefits owner"
+  },
+  "contractor-payment-administration": {
+    "scenario": "A contractor submits a revised invoice while the prior amount is awaiting review.",
+    "evidence": "Agreement reference, invoice versions, and approval status",
+    "check": "Confirm the accepted invoice and authorized payment schedule",
+    "owner": "Finance owner"
+  },
+  "custom-payroll-reports": {
+    "scenario": "Department totals disagree because two reports use different effective dates.",
+    "evidence": "Date basis, source register, and department mapping",
+    "check": "Document the reporting rule and reconcile the affected totals",
+    "owner": "Payroll reporting owner"
+  },
+  "customer-support": {
+    "scenario": "An employee requests a payroll correction through a general support channel.",
+    "evidence": "Case ID, approved private channel, and issue status",
+    "check": "Move the case to the authorized payroll queue before discussing personal details",
+    "owner": "Support supervisor"
+  },
+  "dedicated-offshore-payroll-team": {
+    "scenario": "A pay cycle’s primary approver is away just before cutoff.",
+    "evidence": "Approval calendar, assigned backup, and open decisions",
+    "check": "Confirm who can act and which items are properly held",
+    "owner": "Payroll manager"
+  },
+  "direct-deposit-setup-services-payroll-outsourced": {
+    "scenario": "An employee requests a deposit change shortly before file preparation.",
+    "evidence": "Restricted request reference, verification state, and applicable cycle",
+    "check": "Complete authorized verification before changing the payment record",
+    "owner": "Authorized payroll owner"
+  },
+  "employee-records-management-outsourcing": {
+    "scenario": "A record correction affects both the employee register and payroll export.",
+    "evidence": "Restricted request ID, approved source, and systems involved",
+    "check": "Confirm the correct value before synchronizing the systems",
+    "owner": "Employee records owner"
+  },
+  "employee-self-service-payroll-portal-support": {
+    "scenario": "A user can sign in but cannot see a newly published pay statement.",
+    "evidence": "Account status, affected pay period, and approved portal support route",
+    "check": "Check the publication and entitlement states before escalating",
+    "owner": "Payroll portal owner"
+  },
+  "garnishment-management": {
+    "scenario": "A revised notice arrives when the current payroll calculation is already under review.",
+    "evidence": "Restricted notice reference, effective date, and existing deduction",
+    "check": "Route the change to the authorized specialist before altering deductions",
+    "owner": "Garnishment reviewer"
+  },
+  "leave-balance-administration": {
+    "scenario": "An approved carryover change is missing from an employee view.",
+    "evidence": "Current balance, approval reference, and period",
+    "check": "Validate the carryover before updating the balance",
+    "owner": "Leave administrator"
+  },
+  "multi-currency-payslips": {
+    "scenario": "A schedule and draft payslip use different source dates for currency conversion.",
+    "evidence": "Currency pair, approved rate source, and pay date",
+    "check": "Confirm which conversion reference applies before approving the statement",
+    "owner": "Payroll finance reviewer"
+  },
+  "multi-state-payroll-processing": {
+    "scenario": "An employee’s reported work location changes during the pay period.",
+    "evidence": "Approved work dates, location records, and affected earnings",
+    "check": "Route the location facts for authorized payroll treatment",
+    "owner": "Payroll compliance owner"
+  },
+  "new-hire-payroll-setup": {
+    "scenario": "A new starter’s approved date is present but a required payroll field is incomplete.",
+    "evidence": "Start date, missing field status, and assigned reviewer",
+    "check": "Clear the required intake fields before approving the first run",
+    "owner": "Payroll intake owner"
+  },
+  "new-hire-reporting": {
+    "scenario": "A corrected start date appears after the reporting worksheet is prepared.",
+    "evidence": "Original record, revised effective date, and submission status",
+    "check": "Confirm which record should be used and track acknowledgment",
+    "owner": "Employer reporting owner"
+  },
+  "operations-support": {
+    "scenario": "A payroll queue is marked finished while an approval is waiting in a different system.",
+    "evidence": "Queue reference, outstanding approval, and cutoff",
+    "check": "Keep the dependency visible until the responsible owner acts",
+    "owner": "Operations lead"
+  },
+  "payroll-audit-support": {
+    "scenario": "An auditor requests an approved register while the available file is a draft.",
+    "evidence": "Request ID, version status, and authorized source location",
+    "check": "Verify the approved copy and permitted distribution before release",
+    "owner": "Payroll audit owner"
+  },
+  "payroll-compliance-support": {
+    "scenario": "A review checkpoint is marked complete without a dated acknowledgment.",
+    "evidence": "Control, applicable cycle, and evidence status",
+    "check": "Obtain the accepted confirmation before closing the review item",
+    "owner": "Compliance reviewer"
+  },
+  "payroll-data-entry": {
+    "scenario": "A worksheet shows two different effective dates for the same input.",
+    "evidence": "Change request, approved source, and affected employee reference",
+    "check": "Resolve the date discrepancy before accepting the import row",
+    "owner": "Payroll data owner"
+  },
+  "payroll-data-migration": {
+    "scenario": "A test import rejects employees who changed departments during the conversion.",
+    "evidence": "Source IDs, department mapping, and rejected rows",
+    "check": "Verify the corrected mappings before any production migration",
+    "owner": "Payroll systems owner"
+  },
+  "payroll-general-ledger-reconciliation": {
+    "scenario": "The register total ties to payroll but one department does not tie to the ledger.",
+    "evidence": "Approved register, allocation map, and ledger variance",
+    "check": "Identify and approve the correct treatment before posting a journal change",
+    "owner": "GL reviewer"
+  },
+  "payroll-policy-administration-service": {
+    "scenario": "An update to cutoff instructions has been approved but teams still use the earlier version.",
+    "evidence": "Policy version, effective date, and distribution list",
+    "check": "Confirm which procedure applies and notify the approved recipients",
+    "owner": "Payroll policy owner"
+  },
+  "payroll-preparation": {
+    "scenario": "An approved overtime amendment arrives after the preview register is generated.",
+    "evidence": "Time approval, preview version, and revised input row",
+    "check": "Validate the amended register before authorizing release",
+    "owner": "Payroll approver"
+  },
+  "payroll-process-documentation-services-outsourced": {
+    "scenario": "A walkthrough stops before showing how an unresolved input affects cutoff.",
+    "evidence": "Draft procedure, example exception, and authorized approval steps",
+    "check": "Record the exception path and test it with the process owner",
+    "owner": "Payroll process owner"
+  },
+  "payroll-query-support": {
+    "scenario": "An employee asks why a deduction reappeared on a later statement.",
+    "evidence": "Restricted case ID, affected period, and approved source",
+    "check": "Verify the reason before the authorized responder explains it",
+    "owner": "Payroll query reviewer"
+  },
+  "payroll-registers-and-journal-entry-preparation-services": {
+    "scenario": "A register adjustment affects the journal after the initial mapping was reviewed.",
+    "evidence": "Register version, modified line, and proposed journal comparison",
+    "check": "Confirm totals and account allocation before the approver posts",
+    "owner": "Payroll accounting owner"
+  },
+  "payroll-regulatory-labor-compliance-support-philippines": {
+    "scenario": "A supporting employer record has a missing signature near a review deadline.",
+    "evidence": "Restricted document status, applicable period, and designated signer",
+    "check": "Route it for authorized review and record completion evidence",
+    "owner": "Employer compliance owner"
+  },
+  "payroll-reporting": {
+    "scenario": "A corrected export changes totals already copied to a management report.",
+    "evidence": "Report version, source cutoff, and affected figures",
+    "check": "Approve the revision and make the superseded version clear",
+    "owner": "Payroll reporting lead"
+  },
+  "payroll-tax-filing": {
+    "scenario": "A draft worksheet differs from the register after a retroactive correction.",
+    "evidence": "Original worksheet, updated register, and affected reporting period",
+    "check": "Verify the reconciliation and obtain authorized filing approval",
+    "owner": "Payroll tax owner"
+  },
+  "payroll-tax-remittance": {
+    "scenario": "An approved remittance appears in the payment tracker but lacks an acknowledgment.",
+    "evidence": "Remittance reference, amount, and current acknowledgment state",
+    "check": "Confirm receipt before closing the tracking item",
+    "owner": "Authorized remittance owner"
+  },
+  "post-payroll-accounting-entries": {
+    "scenario": "A correction appears in a later register but affects a closed-period schedule.",
+    "evidence": "Correction reference, ledger period, and current journal status",
+    "check": "Confirm what the accounting owner approves for posting",
+    "owner": "Controller"
+  },
+  "reporting-and-qa": {
+    "scenario": "A report shows fewer rejected entries after the intake definition changed.",
+    "evidence": "Old and new rules, reviewed sample, and affected totals",
+    "check": "Separate real improvement from a change in counting",
+    "owner": "Payroll QA lead"
+  },
+  "time-and-attendance-tracking": {
+    "scenario": "A supervisor approves a correction after the attendance export is pulled.",
+    "evidence": "Original entry, approved correction, and export timestamp",
+    "check": "Update the accepted cycle only after reconciling the amendment",
+    "owner": "Timekeeping owner"
+  },
+  "timekeeping-and-payroll-data-import": {
+    "scenario": "A timekeeping export rounds minutes differently from the destination payroll import.",
+    "evidence": "Source rows, approved rounding rule, and import exceptions",
+    "check": "Validate converted hours on a sample before releasing the batch",
+    "owner": "Payroll integration owner"
+  },
+  "timesheet-reconciliation": {
+    "scenario": "A timesheet shift crosses midnight and appears under different dates in two systems.",
+    "evidence": "Shift reference, approved time zone, and reported totals",
+    "check": "Apply the approved boundary and verify the cycle total",
+    "owner": "Timesheet reviewer"
+  },
+  "year-end-payroll-preparation": {
+    "scenario": "A final adjustment changes year totals after reconciliation has begun.",
+    "evidence": "Adjustment approval, previous annual register, and affected year-end schedule",
+    "check": "Refresh the affected schedules and obtain final sign-off",
+    "owner": "Year-end payroll owner"
+  }
+}
