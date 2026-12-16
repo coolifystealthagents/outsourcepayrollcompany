@@ -140,6 +140,15 @@ export const blogPosts: { slug: string; title: string; excerpt: string; minutes:
     "minutes": 14,
     "published": "2026-09-28",
     "batchIndex": 1
+  },
+  {
+    "slug": "payroll-services",
+    "title": "Payroll Services",
+    "excerpt": "An overview of payroll services tailored for small to medium businesses, highlighting features, regional options, and selection tips to streamline payroll operations.",
+    "minutes": 7,
+    "image": "/images/blog/december-16/payroll-services.webp",
+    "published": "2026-12-16",
+    "batchIndex": 1
   }
 ];
 

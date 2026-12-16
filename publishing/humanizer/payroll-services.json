@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/payroll-services.before.md",
+  "before_sha256": "dd6ce29277e4fadaf1d3226f5f8d457ecbf713d9ccd34655b71760bbc54b5fbc",
+  "audit_path": "publishing/humanizer/payroll-services.audit.md",
+  "final_sha256": "a58c2e53bfea5f95d64cad9d5e09f69d3cdde52f241e15ee59349e996c8db44d",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Payroll Services",
+    "Overview of Payroll Services Available",
+    "Features Commonly Offered by Payroll Providers",
+    "How Payroll Services Support Small to Medium Businesses",
+    "Regional Payroll Service Options",
+    "Comparison of Payroll Service Providers in Dallas and Indianapolis",
+    "Tips for Selecting Payroll Services",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
