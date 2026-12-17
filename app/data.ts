@@ -149,6 +149,15 @@ export const blogPosts: { slug: string; title: string; excerpt: string; minutes:
     "image": "/images/blog/december-16/payroll-services.webp",
     "published": "2026-12-16",
     "batchIndex": 1
+  },
+  {
+    "slug": "payroll-software",
+    "title": "Payroll Software",
+    "excerpt": "Explore payroll software with practical steps, examples, and checks for deciding how to apply it to your workflow.",
+    "minutes": 7,
+    "image": "/images/blog/december-17/payroll-software.webp",
+    "published": "2026-12-17",
+    "batchIndex": 1
   }
 ];
 

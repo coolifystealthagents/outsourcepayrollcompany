@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/payroll-software.before.md",
+  "before_sha256": "a40b62272d110000882cc3d1945f1e7a1ca44081a46fcf5ed59b87941e67d739",
+  "audit_path": "publishing/humanizer/payroll-software.audit.md",
+  "final_sha256": "2f5ee371a9b502fdafc9d6db03b160c2af90c5559bd8cb3bb2dc907f1e749f75",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Payroll Software",
+    "Introduction to Payroll Software",
+    "Automation Features and Benefits",
+    "Affordability and Accessibility for Small Businesses",
+    "Popular Payroll Software Options",
+    "Implementation Tips and Best Practices",
+    "FAQ: How payroll software automates payroll processes",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
