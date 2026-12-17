@@ -6,6 +6,8 @@ import { Dec15Article } from '../../dec15-payroll-article';
 import { dec15Article } from '../../dec15-blog';
 import { Dec16Article } from '../../dec16-payroll-services-article';
 import { dec16Article } from '../../dec16-payroll-services';
+import { Dec17Article } from '../../dec17-payroll-software-article';
+import { dec17Article } from '../../dec17-payroll-software';
 
 const siteUrl = 'https://outsourcepayrollcompany.com';
 
@@ -103,6 +105,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  if (slug === dec17Article.slug) return <Dec17Article article={dec17Article} />;
   if (slug === dec16Article.slug) return <Dec16Article article={dec16Article} />;
   if (slug === dec15Article.slug) return <Dec15Article article={dec15Article} />;
   const post = blogPosts.find((item) => item.slug === slug);
