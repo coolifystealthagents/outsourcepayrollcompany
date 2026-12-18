@@ -1,0 +1,222 @@
+{
+  "payroll-data-entry": {
+    "tasks": [
+      "Collect approved time, earnings and employee-change source records by pay period.",
+      "Stage approved inputs in the agreed worksheet or queue, recording source and effective date.",
+      "Identify duplicate rows, missing fields and contradictory values for the reviewer.",
+      "Maintain a batch status and correction log before the owner accepts the inputs."
+    ],
+    "inputs": [
+      "Approved input file and required field definitions",
+      "Pay-period calendar and named approver",
+      "Secure staging location and escalation instructions"
+    ],
+    "workflow": [
+      "Establish a sample batch of accepted input records.",
+      "Compare the staged batch with source totals and verify employee identifiers.",
+      "Return the reviewed entries and unresolved issues for owner acceptance."
+    ],
+    "control": "Validate unique employee references, effective dates and source totals before marking entries ready.",
+    "example": "An approved change arrives with a new effective date after the batch is staged. Identify the affected row, hold the update and request the owner’s decision before submitting the corrected batch.",
+    "faqQuestion": "Can support enter changes directly in our payroll system?",
+    "faqAnswer": "Only within your approved access and staging instructions. Your authorized payroll owner approves changes and accepts the final input batch."
+  },
+  "payroll-preparation": {
+    "tasks": [
+      "Collect approved time, employee-change and deduction inputs for the upcoming run.",
+      "Track outstanding supervisor approvals and records that arrived after cutoff.",
+      "Prepare a staged input checklist with source references, exceptions and confirmed totals.",
+      "Organize the review packet and route unresolved pay, banking or tax questions to the authorized owner."
+    ],
+    "inputs": [
+      "Approved payroll calendar and cutoff checklist",
+      "Finalized timesheets and approved employee changes",
+      "Named review owner and secure handoff instructions"
+    ],
+    "workflow": [
+      "Identify the specific pay group and the expected records for the period.",
+      "Compare the received records to the input checklist and separate held items from the ready batch.",
+      "Deliver the review packet and update it if the owner approves a correction."
+    ],
+    "control": "Reconcile the ready batch to its approved source records and keep unresolved inputs out of the handoff.",
+    "example": "The pay-period checklist shows a missing manager approval shortly before the provider cutoff. Keep the item held, identify the owner and include its status in the pre-run handoff.",
+    "faqQuestion": "Does preparation include releasing payroll?",
+    "faqAnswer": "Preparation covers the agreed input and review tasks. An authorized payroll owner or provider retains final calculation, approval and payment release."
+  },
+  "benefits-deduction-administration": {
+    "tasks": [
+      "Collect approved enrollment, cancellation and benefit change records.",
+      "Compare each change’s effective date with the relevant pay period and deduction schedule.",
+      "Stage approved deduction updates and identify incomplete or conflicting records.",
+      "Maintain a restricted exception list for the benefits and payroll reviewers."
+    ],
+    "inputs": [
+      "Approved enrollment or change record",
+      "Deduction schedule, effective dates and pay calendar",
+      "Named reviewer and restricted record access"
+    ],
+    "workflow": [
+      "Confirm the deduction group and approved change sources for a representative cycle.",
+      "Compare staged deductions against the approved schedule and identify discrepancies.",
+      "Return the deduction worklist and pending decisions for owner review."
+    ],
+    "control": "Verify the enrollment reference and effective date against the approved schedule before staging a deduction.",
+    "example": "A deduction appears on a draft register even though the employee has an approved cancellation. Compare the cancellation effective date with the current period and route the discrepancy to the authorized reviewer.",
+    "faqQuestion": "Who decides whether a benefit deduction changes?",
+    "faqAnswer": "The authorized benefits or payroll owner confirms eligibility, amounts and effective dates. The support role prepares and reconciles the records for that review."
+  },
+  "new-hire-payroll-setup": {
+    "tasks": [
+      "Prepare a restricted readiness checklist for approved new-starter records.",
+      "Check start dates, required fields and payroll group assignments against authorized instructions.",
+      "Identify missing source documents, unverified fields and approval dependencies.",
+      "Hand off the completed checklist and outstanding items for payroll owner review."
+    ],
+    "inputs": [
+      "Approved starter record and start date",
+      "Payroll setup field requirements and approved instructions",
+      "Authorized reviewer and secure access route"
+    ],
+    "workflow": [
+      "Agree which fields are required for the first pay cycle.",
+      "Compare each starter’s approved records with the readiness checklist.",
+      "Route incomplete items and hand off the accepted intake record."
+    ],
+    "control": "Check that each starter has an approved source reference and effective date before the record enters the ready queue.",
+    "example": "A new starter is expected in the coming pay cycle, but a required record has not been approved. Document the missing item and its owner, then confirm the readiness status before the payroll handoff.",
+    "faqQuestion": "Can a support role approve new pay details?",
+    "faqAnswer": "No. The authorized payroll or HR owner approves employee classification, pay, banking and record changes. Support prepares the intake checklist."
+  },
+  "payroll-query-support": {
+    "tasks": [
+      "Log employee questions using the approved case identifier and restricted channel.",
+      "Identify routine status or navigation requests that have an authorized response.",
+      "Organize the affected pay period and approved source references for correction requests.",
+      "Route unresolved or sensitive matters to the designated payroll owner and track the outcome."
+    ],
+    "inputs": [
+      "Approved payroll inquiry categories and response guide",
+      "Secure case system and source access rules",
+      "Named escalation owners and response expectations"
+    ],
+    "workflow": [
+      "Agree which questions can receive an approved administrative response.",
+      "Classify incoming inquiries and link only the required restricted references.",
+      "Send the approved response or refer the case to the proper owner and track its status."
+    ],
+    "control": "Verify each response against the approved guidance and avoid sharing private payroll details in general channels.",
+    "example": "An employee reports that the amount on a pay statement differs from expectations. Log the affected period and route the case privately for the authorized payroll reviewer to investigate.",
+    "faqQuestion": "Can an assistant explain an adjustment to pay?",
+    "faqAnswer": "The support role can provide approved administrative information. Interpretation of earnings, tax, deductions or corrections goes to the authorized owner."
+  },
+  "leave-balance-administration": {
+    "tasks": [
+      "Collect approved leave requests, carryover records and balance adjustments.",
+      "Compare current-period leave usage with the agreed attendance and leave sources.",
+      "Prepare a dated balance rollforward and identify mismatches or missing approvals.",
+      "Route unclear policy or adjustment decisions to the authorized HR or payroll owner."
+    ],
+    "inputs": [
+      "Approved opening leave balance and movement records",
+      "Approved leave rules, cutoff and carryover instructions",
+      "Named reviewer and secure balance records"
+    ],
+    "workflow": [
+      "Confirm the reporting period and accepted opening balances.",
+      "Reconcile approved leave movement against the current balance file.",
+      "Return the rollforward, exceptions and proposed administrative follow-up for owner review."
+    ],
+    "control": "Trace each balance movement to an approved source and retain a record of unresolved carryover differences.",
+    "example": "A leave balance differs between the attendance system and the employee view. Compare the approved leave movement records and ask the owner to confirm which record should be corrected.",
+    "faqQuestion": "Can support determine leave eligibility?",
+    "faqAnswer": "The authorized HR or payroll owner interprets eligibility and approves adjustments. Support prepares records and flags unexplained differences."
+  },
+  "payroll-reporting": {
+    "tasks": [
+      "Collect finalized payroll register exports and approved reporting definitions.",
+      "Prepare control totals and department or pay-group breakdowns from the accepted data.",
+      "Compare period figures and flag unexplained differences for review.",
+      "Maintain report versions and document changes requested by the finance reviewer."
+    ],
+    "inputs": [
+      "Approved register export and cutoff date",
+      "Reporting definitions, grouping rules and control totals",
+      "Named report owner and secure distribution list"
+    ],
+    "workflow": [
+      "Confirm the report’s date basis, measures and expected output.",
+      "Prepare the report and reconcile its totals against the accepted register.",
+      "Return the reviewed pack with explaining items and a version reference."
+    ],
+    "control": "Reconcile report totals to the accepted register and make superseded drafts clear to the reviewer.",
+    "example": "A finance reviewer asks why a department total differs from the prior report. Trace the source register and mapping, then document the variance or ask the owner to resolve an unexplained difference.",
+    "faqQuestion": "Can the report be shared outside payroll?",
+    "faqAnswer": "Use the approved distribution list and access rules. The designated owner determines which information and totals may be shared."
+  },
+  "contractor-payment-administration": {
+    "tasks": [
+      "Collect contractor invoices, agreement references and approved service records.",
+      "Record invoice dates, cutoff status and authorized approval references.",
+      "Identify revised invoices, duplicates and missing payment-owner decisions.",
+      "Prepare the payment-administration handoff with outstanding questions and accepted invoice versions."
+    ],
+    "inputs": [
+      "Approved agreement and submitted invoice records",
+      "Payment calendar and accepted review rules",
+      "Named payment owner and secure invoice location"
+    ],
+    "workflow": [
+      "Confirm the invoices due for the agreed cutoff.",
+      "Match each invoice to its accepted reference and identify conflicting versions.",
+      "Hand off the reviewed register and pending questions to the payment owner."
+    ],
+    "control": "Verify accepted invoice version, source reference and approval status before recording an item as ready.",
+    "example": "A contractor submits a corrected invoice after the first amount has been logged. Retain both references and route the accepted-version decision to the authorized owner.",
+    "faqQuestion": "Does the support role release contractor payments?",
+    "faqAnswer": "No. The authorized business or finance owner approves the invoice and releases payment. Support organizes the records and tracks administrative status."
+  },
+  "year-end-payroll-preparation": {
+    "tasks": [
+      "Collect finalized periodic payroll registers and approved year-end adjustments.",
+      "Prepare the reconciliation schedule and identify missing or contradictory source records.",
+      "Stage draft reporting inputs with the current register-version references.",
+      "Maintain a dated corrections queue for the designated year-end reviewer."
+    ],
+    "inputs": [
+      "Finalized annual and periodic register extracts",
+      "Approved year-end reporting checklist and adjustment records",
+      "Authorized reviewer and filing handoff instructions"
+    ],
+    "workflow": [
+      "Confirm the year-end reporting period and accepted source registers.",
+      "Reconcile the annual schedule to the periodic totals and record explaining items.",
+      "Return the revised workpapers and outstanding corrections for authorized review."
+    ],
+    "control": "Match annual totals to the periodic registers and record any later-approved adjustments against the affected schedule.",
+    "example": "A correction is approved after annual schedules have been prepared. Link it to the affected period, refresh the relevant reconciliation and submit the revised schedule for authorized review.",
+    "faqQuestion": "Who files or certifies year-end returns?",
+    "faqAnswer": "The authorized payroll owner or qualified filer owns final filing and certification. Support prepares reviewable schedules and correction records."
+  },
+  "timesheet-reconciliation": {
+    "tasks": [
+      "Collect the approved time-clock, scheduling and timesheet exports for the pay period.",
+      "Compare employee identifiers, hours and approved corrections across the relevant sources.",
+      "Flag missing approvals, duplicates and entries that cross cutoff or shift boundaries.",
+      "Prepare the reconciliation register with accepted totals and unresolved differences."
+    ],
+    "inputs": [
+      "Approved timekeeping export and pay-period calendar",
+      "Rules for rounding, overnight shifts and supervisor approval",
+      "Named reviewer and secure record location"
+    ],
+    "workflow": [
+      "Define the period boundary and accepted timekeeping sources.",
+      "Compare the approved time totals to the staged payroll input and log exceptions.",
+      "Return reconciled totals and hold unresolved entries for owner review."
+    ],
+    "control": "Verify employee identifiers, shift dates and approved corrections before accepting a period total.",
+    "example": "An overnight shift appears under different dates in two exports. Record the source timestamps and ask the supervisor to confirm the approved boundary before the payroll owner accepts the hours.",
+    "faqQuestion": "Can support approve hours or overtime?",
+    "faqAnswer": "The authorized supervisor or payroll owner approves hours and overtime. Support compares records, captures differences and prepares the reconciliation."
+  }
+}

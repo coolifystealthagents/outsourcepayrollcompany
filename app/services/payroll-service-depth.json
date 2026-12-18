@@ -1,0 +1,347 @@
+{
+  "time-and-attendance-tracking": {
+    "audience": "Supervisors and payroll teams coordinating hourly staff, including shift-based operations.",
+    "challenge": "Late clock corrections and incomplete approvals can leave the recorded hours out of step with the payroll cutoff.",
+    "tasks": [
+      "Collect clock records and match them to the scheduled shifts.",
+      "Identify missing punches, overnight shifts and unapproved corrections.",
+      "Prepare an attendance register that separates approved totals from unresolved time."
+    ],
+    "inputs": [
+      "Schedule and timekeeping export",
+      "Approved rules for rounding, breaks and cutoff"
+    ],
+    "control": "Reconcile hours by employee and period against the accepted export.",
+    "benefit": "A supervisor can see what needs approval before the run instead of chasing each time entry."
+  },
+  "payroll-data-migration": {
+    "audience": "Payroll and HR teams moving between systems or consolidating employee records.",
+    "challenge": "An import can accept a record while quietly losing a department, effective date or historical balance.",
+    "tasks": [
+      "Map each source field and identifier to the destination.",
+      "Build a redacted test extract and record rejected or unmatched rows.",
+      "Compare parallel-run totals and return the mapping exceptions for sign-off."
+    ],
+    "inputs": [
+      "Source field dictionary and destination import schema",
+      "Approved mapping rules and test data"
+    ],
+    "control": "Keep production data unchanged until the owner approves the test comparisons.",
+    "benefit": "A traceable mapping and rejection log give the migration owner a specific set of items to resolve."
+  },
+  "payroll-tax-filing": {
+    "audience": "Payroll owners and qualified filers preparing periodic filings from finalized registers.",
+    "challenge": "Register changes, revised periods and incomplete source references can make a draft filing difficult to verify.",
+    "tasks": [
+      "Gather finalized register totals and the approved reporting-period definitions.",
+      "Prepare the working filing schedule with source links and comparison totals.",
+      "Record unresolved differences and route the draft to the authorized filer."
+    ],
+    "inputs": [
+      "Finalized payroll register and filing calendar",
+      "Approved reporting and reconciliation instructions"
+    ],
+    "control": "Tie each draft amount back to the finalized register and record later adjustments.",
+    "benefit": "The authorized filer receives a consolidated workpaper with the reconciliation questions visible."
+  },
+  "payroll-tax-remittance": {
+    "audience": "Payroll and finance teams coordinating remittances across multiple jurisdictions.",
+    "challenge": "A remittance can appear complete in a tracker even when an acknowledgment or agency reference is missing.",
+    "tasks": [
+      "Match approved remittance amounts and deadlines to the relevant notice or register.",
+      "Prepare the payment-tracking worksheet with the agency and period references.",
+      "Follow up on acknowledgment gaps through the approved channel."
+    ],
+    "inputs": [
+      "Approved agency notices and remittance register",
+      "Authorized payer, due dates and acknowledgment location"
+    ],
+    "control": "Match the amount, period and acknowledgment before marking a remittance complete.",
+    "benefit": "The payment owner can distinguish items waiting on approval, release or confirmation."
+  },
+  "dedicated-offshore-payroll-team": {
+    "audience": "Growing payroll teams balancing recurring cutoffs with employee queries and back-office preparation.",
+    "challenge": "When the same owner collects inputs, tracks exceptions and reviews every handoff, an absence can stall the cycle.",
+    "tasks": [
+      "Define the recurring support queues and named decision owners.",
+      "Organize cutoff coverage, backup contacts and approved system access.",
+      "Maintain a shared handoff tracker with open items and review dates."
+    ],
+    "inputs": [
+      "Payroll calendar, role brief and sample handoffs",
+      "Access matrix and escalation contacts"
+    ],
+    "control": "Review coverage and open approvals before each cutoff; keep privileges aligned with assigned tasks.",
+    "benefit": "A documented queue helps the internal payroll owner delegate repeatable preparation while retaining approvals."
+  },
+  "multi-state-payroll-processing": {
+    "audience": "Employers with staff working in multiple locations, pay groups or compensation arrangements.",
+    "challenge": "A mid-period location or compensation change needs an effective date and review before processing can proceed.",
+    "tasks": [
+      "Collect approved work-location, pay-group and compensation inputs.",
+      "Prepare a jurisdiction worklist and flag missing or conflicting source details.",
+      "Route the staged records and exceptions to the payroll owner for review."
+    ],
+    "inputs": [
+      "Approved employee location history and pay-period inputs",
+      "Qualified reviewer and classification instructions"
+    ],
+    "control": "Compare work dates and earnings to their source records; route jurisdiction decisions for qualified review.",
+    "benefit": "The payroll owner can review a single worklist for location and compensation exceptions."
+  },
+  "payroll-compliance-support": {
+    "audience": "Payroll managers coordinating recurring control reviews and evidence collection.",
+    "challenge": "A completed checklist can conceal missing evidence if its sign-off date or reviewer is absent.",
+    "tasks": [
+      "Maintain the approved control inventory and calendar.",
+      "Collect evidence references for the current review cycle.",
+      "Track incomplete checkpoints and route questions to the designated control owner."
+    ],
+    "inputs": [
+      "Approved control list, reporting calendar and evidence requirements",
+      "Named reviewers and escalation thresholds"
+    ],
+    "control": "Require a dated acknowledgement and source reference before recording completion.",
+    "benefit": "A control owner can see outstanding evidence and review responsibilities ahead of the deadline."
+  },
+  "garnishment-management": {
+    "audience": "Payroll teams administering restricted deduction notices subject to specialist review.",
+    "challenge": "Revised notices or overlapping effective dates can create uncertainty about which approved deduction applies.",
+    "tasks": [
+      "Log restricted notice references and relevant effective dates.",
+      "Compare the working deduction queue with authorized instructions.",
+      "Route new or revised notices and keep unresolved changes on hold."
+    ],
+    "inputs": [
+      "Restricted notice register and approved deduction instructions",
+      "Authorized specialist and secure review channel"
+    ],
+    "control": "Match the notice version to the approved instruction before staging an entry.",
+    "benefit": "The specialist receives a reviewable queue without broad distribution of sensitive notice details."
+  },
+  "multi-currency-payslips": {
+    "audience": "Organizations preparing payroll statements for internationally distributed employees.",
+    "challenge": "Draft statements can use inconsistent display currencies, source amounts or conversion dates.",
+    "tasks": [
+      "Record the approved source and display currencies for each statement.",
+      "Compare approved conversion references to the draft statement inputs.",
+      "Prepare a review checklist with unmatched amounts and missing rate provenance."
+    ],
+    "inputs": [
+      "Approved currency, conversion date and rate source",
+      "Statement layout and finalized source amounts"
+    ],
+    "control": "Reconcile displayed values to the approved conversion reference and preserve rounding differences for review.",
+    "benefit": "The statement reviewer can trace each converted amount to the source used."
+  },
+  "employee-records-management-outsourcing": {
+    "audience": "HR and payroll operations teams keeping employee master records organized.",
+    "challenge": "A correction recorded in HR may never reach the payroll export, or may be scheduled in the wrong period.",
+    "tasks": [
+      "Index restricted change requests and approved record references.",
+      "Compare effective dates and required fields across the agreed systems.",
+      "Prepare a synchronization worklist and record outstanding approvals."
+    ],
+    "inputs": [
+      "Approved record-change process and required fields",
+      "Named system access and authorized data owner"
+    ],
+    "control": "Use request identifiers and source evidence to resolve conflicts before the authorized update.",
+    "benefit": "The payroll owner gains a clear view of records ready for correction and those awaiting approval."
+  },
+  "payroll-audit-support": {
+    "audience": "Finance or payroll teams answering internal or external audit evidence requests.",
+    "challenge": "A draft register or an unapproved version may be mistaken for the final record if the evidence trail is incomplete.",
+    "tasks": [
+      "Index audit requests and identify the designated evidence owner.",
+      "Locate the approved versions and record permitted distribution references.",
+      "Maintain the open findings and requests log through authorized responses."
+    ],
+    "inputs": [
+      "Audit request list, approved record locations and review deadlines",
+      "Evidence owner and access restrictions"
+    ],
+    "control": "Verify version, source and permitted recipients before routing evidence.",
+    "benefit": "Reviewers can follow the evidence index without searching multiple queues for the same request."
+  },
+  "custom-payroll-reports": {
+    "audience": "Finance partners and payroll managers needing recurring department or pay-group reporting.",
+    "challenge": "Reports built on different date bases or department mappings can disagree even with the same payroll source.",
+    "tasks": [
+      "Document the requested measures, date basis and grouping rules.",
+      "Prepare a sample report using approved register data.",
+      "Reconcile totals and record exceptions to the reporting definition."
+    ],
+    "inputs": [
+      "Approved register export and requested measures",
+      "Department mappings and representative report output"
+    ],
+    "control": "Compare control totals to the source and log changes to the report definition.",
+    "benefit": "A reusable reporting definition lets reviewers explain changes and reproduce the output."
+  },
+  "payroll-regulatory-labor-compliance-support-philippines": {
+    "audience": "Employers coordinating Philippine payroll records and deadlines with qualified advisers.",
+    "challenge": "Incomplete employer records or missing signatures can leave the review team without sufficient evidence near a deadline.",
+    "tasks": [
+      "Maintain the approved payroll deadline and evidence tracker.",
+      "Organize restricted source records against the agreed review checklist.",
+      "Escalate incomplete documents and rule interpretation to qualified reviewers."
+    ],
+    "inputs": [
+      "Approved Philippine payroll compliance calendar and documentation checklist",
+      "Authorized reviewer and secure record locations"
+    ],
+    "control": "Track completion from the approved documentary evidence, including missing acknowledgments.",
+    "benefit": "The qualified reviewer has an organized view of upcoming dates and outstanding documentation."
+  },
+  "accruable-benefits-reporting": {
+    "audience": "Benefits and finance teams reviewing period-end accrual balances.",
+    "challenge": "Approved absences, adjustments or carryover changes can be omitted when the period report is prepared from an older extract.",
+    "tasks": [
+      "Collect approved opening balances and current-period movement records.",
+      "Prepare a rollforward by benefit category and reporting period.",
+      "Reconcile adjustments and question any difference against the closing source."
+    ],
+    "inputs": [
+      "Approved accrual rules and opening balance",
+      "Absence and adjustment register with reporting cutoff"
+    ],
+    "control": "Reconcile opening balance plus approved movements to the closing total before circulation.",
+    "benefit": "The reviewer can isolate which approved movement explains a balance change."
+  },
+  "payroll-registers-and-journal-entry-preparation-services": {
+    "audience": "Accounting and payroll teams preparing journal workpapers from approved payroll runs.",
+    "challenge": "A late register adjustment can make the draft journal disagree with the approved payroll version.",
+    "tasks": [
+      "Obtain the finalized register and approved account mapping.",
+      "Prepare a register-to-journal workpaper with control totals.",
+      "Compare changed lines and route allocation or posting exceptions."
+    ],
+    "inputs": [
+      "Finalized register and chart-of-accounts mapping",
+      "Approved journal format and posting reviewer"
+    ],
+    "control": "Reconcile debit and credit totals and trace mapped lines before handing off the draft.",
+    "benefit": "The accounting reviewer receives a journal workpaper linked to payroll source amounts."
+  },
+  "post-payroll-accounting-entries": {
+    "audience": "Accounting teams preparing entries and corrections after payroll is finalized.",
+    "challenge": "A later payroll correction may affect a closed accounting period and require an authorized treatment decision.",
+    "tasks": [
+      "Collect the finalized run and approved adjustments.",
+      "Prepare the post-payroll entry schedule with period and account references.",
+      "Identify closed-period and unresolved posting exceptions for the accounting owner."
+    ],
+    "inputs": [
+      "Finalized register, ledger period and approved posting rules",
+      "Accounting reviewer and entry reference format"
+    ],
+    "control": "Match the proposed entry against source amounts and the approved posting period.",
+    "benefit": "A dated entry package helps the accounting owner review adjustments without losing the original run history."
+  },
+  "payroll-general-ledger-reconciliation": {
+    "audience": "Finance teams comparing payroll totals with the general ledger during close.",
+    "challenge": "A register can tie in total while department or account allocations still differ from the ledger.",
+    "tasks": [
+      "Match payroll register lines with the approved allocation map.",
+      "Compare payroll and ledger balances by account or department.",
+      "Record explaining items, source IDs and proposed follow-up for review."
+    ],
+    "inputs": [
+      "Finalized payroll register and ledger extract",
+      "Approved account mapping and reconciliation template"
+    ],
+    "control": "Confirm each explaining item has a traceable source and a named review owner.",
+    "benefit": "Finance can identify the remaining variance and its supporting records before closing the period."
+  },
+  "employee-self-service-payroll-portal-support": {
+    "audience": "HR service desks handling recurring employee portal navigation and access questions.",
+    "challenge": "Access and publication issues can look identical to an employee even though different teams own the resolution.",
+    "tasks": [
+      "Log portal queries in the approved case system.",
+      "Use authorized navigation instructions and identify access or publication issues.",
+      "Route sensitive account changes through the approved private channel."
+    ],
+    "inputs": [
+      "Approved portal support guide and case categories",
+      "Authorized access escalation route"
+    ],
+    "control": "Keep private pay information within the restricted channel and verify the case status before closure.",
+    "benefit": "The employee support owner can distinguish navigation questions from cases needing payroll or access review."
+  },
+  "payroll-process-documentation-services-outsourced": {
+    "audience": "Payroll operations managers preparing runbooks and onboarding materials.",
+    "challenge": "A process can work for its current owner but break when a backup cannot find the approval path or source document.",
+    "tasks": [
+      "Capture the approved sequence, prerequisites and handoff points.",
+      "Draft a runbook with exceptions, contacts and sample outputs.",
+      "Ask the designated process owner to walk through a representative cycle."
+    ],
+    "inputs": [
+      "Existing payroll checklist and approved process notes",
+      "Representative sample and named reviewers"
+    ],
+    "control": "Record ownership, version and exception routes before publishing the approved instructions.",
+    "benefit": "A backup can locate the current instructions and identify where an approval is required."
+  },
+  "payroll-policy-administration-service": {
+    "audience": "HR and payroll teams maintaining approved policy versions and employee notices.",
+    "challenge": "Teams may continue using older cutoff or deduction instructions after a policy update takes effect.",
+    "tasks": [
+      "Maintain the approved policy version and effective-date register.",
+      "Prepare update notices from the authorized wording and distribution list.",
+      "Log questions requiring interpretation and track acknowledgments."
+    ],
+    "inputs": [
+      "Approved policy text, dates and audience",
+      "Policy owner and approved communication routes"
+    ],
+    "control": "Compare the distributed notice with the approved version and keep superseded instructions distinct.",
+    "benefit": "The policy owner can see which teams received the current instructions and which questions remain open."
+  },
+  "direct-deposit-setup-services-payroll-outsourced": {
+    "audience": "Payroll teams coordinating restricted direct-deposit setup and change requests.",
+    "challenge": "A deposit change arriving just before cutoff can put payment details at risk if identity verification is incomplete.",
+    "tasks": [
+      "Document restricted request references and verification status.",
+      "Prepare the approved setup checklist and flag unclear or late requests.",
+      "Route requests to authorized staff for verification and final bank-record changes."
+    ],
+    "inputs": [
+      "Approved deposit-change procedure and secure request channel",
+      "Authorized verification and payroll cutoff rules"
+    ],
+    "control": "Keep bank details inside the restricted system and require recorded approval before any change.",
+    "benefit": "The payroll owner has a visible queue of verified and pending requests before the payment file is prepared."
+  },
+  "timekeeping-and-payroll-data-import": {
+    "audience": "Payroll teams transferring approved time records between timekeeping and payroll systems.",
+    "challenge": "Different rounding rules, identifiers or period boundaries can produce errors during import even when source records are approved.",
+    "tasks": [
+      "Map approved timekeeping fields to payroll import fields.",
+      "Prepare a test batch and compare employee and period totals.",
+      "Record rejected rows and route conversion or rounding exceptions."
+    ],
+    "inputs": [
+      "Approved time export and import specification",
+      "Mapping, rounding and cutoff instructions"
+    ],
+    "control": "Compare converted and source totals on the sample and log all unresolved rejected records.",
+    "benefit": "The payroll reviewer sees which records are ready for import and which need correction."
+  },
+  "new-hire-reporting": {
+    "audience": "HR and payroll teams collecting new-start records for authorized reporting.",
+    "challenge": "An updated employment date can leave a prepared reporting worksheet using an outdated source record.",
+    "tasks": [
+      "Collect approved new-hire reporting fields and effective dates.",
+      "Prepare the state-routing worksheet and identify incomplete records.",
+      "Hand the reviewed packet to the authorized filer and track acknowledgment."
+    ],
+    "inputs": [
+      "Approved new-starter record and reporting instructions",
+      "Authorized filer and due-date calendar"
+    ],
+    "control": "Verify corrected effective dates and submission status before closing a reporting item.",
+    "benefit": "The reporting owner receives a current readiness view and can follow each prepared record through acknowledgment."
+  }
+}
