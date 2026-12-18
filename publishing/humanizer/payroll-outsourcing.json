@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/payroll-outsourcing.before.md",
+  "before_sha256": "d3acdeade4c9126e5f024d6e4d5dfe65fc01515390eb8d9f450fe218a971ce8f",
+  "audit_path": "publishing/humanizer/payroll-outsourcing.audit.md",
+  "final_sha256": "811c2a994fef96f5faf74b9c8019ff3b1c308edda83f6317d659522477cb4290",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Payroll Outsourcing",
+    "Understanding Payroll Outsourcing",
+    "Top Payroll Service Providers Overview",
+    "List of top outsourced payroll service companies for 2025",
+    "Criteria for Selecting Outsourced Payroll Services",
+    "Benefits and Challenges of Payroll Outsourcing",
+    "Future Trends in Payroll Outsourcing",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

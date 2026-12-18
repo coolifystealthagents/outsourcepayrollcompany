@@ -158,6 +158,15 @@ export const blogPosts: { slug: string; title: string; excerpt: string; minutes:
     "image": "/images/blog/december-17/payroll-software.webp",
     "published": "2026-12-17",
     "batchIndex": 1
+  },
+  {
+    "slug": "payroll-outsourcing",
+    "title": "Payroll Outsourcing",
+    "excerpt": "A detailed blog on payroll outsourcing, featuring leading providers, selection criteria, benefits, challenges, and emerging trends shaping the outsourcing landscape.",
+    "minutes": 7,
+    "image": "/images/blog/december-18/payroll-outsourcing.webp",
+    "published": "2026-12-18",
+    "batchIndex": 1
   }
 ];
 
