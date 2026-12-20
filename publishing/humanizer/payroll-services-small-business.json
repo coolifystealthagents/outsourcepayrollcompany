@@ -1,0 +1,31 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/payroll-services-small-business.before.md",
+  "before_sha256": "a73ce7a04b3c45d78f4d451a4044e7682c9041f6ae75e69980e944a1bf96962a",
+  "audit_path": "publishing/humanizer/payroll-services-small-business.audit.md",
+  "final_sha256": "bb40d7d01c64b48f987b8fa5f2a79b3d7393d16095d0d39a6ac5463efd303b15",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Payroll Services for Small Business",
+    "Payroll Needs of Small Businesses",
+    "Best Payroll Software Services for Small Businesses",
+    "Options for Single Employee Payroll Management",
+    "Cost and Feature Comparisons",
+    "Payroll plan price comparison",
+    "Tips for Choosing Payroll Services for SMBs",
+    "FAQ: Payroll Solutions for Businesses With One Employee",
+    "Can I run payroll for just one employee?",
+    "Which plan is best for one worker?",
+    "Can the owner be the only employee?",
+    "What records should I keep?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

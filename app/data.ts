@@ -167,6 +167,15 @@ export const blogPosts: { slug: string; title: string; excerpt: string; minutes:
     "image": "/images/blog/december-18/payroll-outsourcing.webp",
     "published": "2026-12-18",
     "batchIndex": 1
+  },
+  {
+    "slug": "payroll-services-small-business",
+    "title": "Payroll Services for Small Business",
+    "excerpt": "Focuses on payroll services and software tailored for small businesses, including solutions for single-employee payroll and guidance on selecting cost-effective options.",
+    "minutes": 7,
+    "image": "/images/blog/december-19/payroll-services-small-business.webp",
+    "published": "2026-12-19",
+    "batchIndex": 1
   }
 ];
 
