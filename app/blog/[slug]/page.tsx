@@ -10,6 +10,8 @@ import { Dec17Article } from '../../dec17-payroll-software-article';
 import { dec17Article } from '../../dec17-payroll-software';
 import { Dec18Article } from '../../dec18-payroll-outsourcing-article';
 import { dec18Article } from '../../dec18-payroll-outsourcing';
+import { Dec19Article } from '../../dec19-payroll-services-small-business-article';
+import { dec19Article } from '../../dec19-payroll-services-small-business';
 
 const siteUrl = 'https://outsourcepayrollcompany.com';
 
@@ -107,6 +109,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  if (slug === dec19Article.slug) return <Dec19Article article={dec19Article} />;
   if (slug === dec18Article.slug) return <Dec18Article article={dec18Article} />;
   if (slug === dec17Article.slug) return <Dec17Article article={dec17Article} />;
   if (slug === dec16Article.slug) return <Dec16Article article={dec16Article} />;
